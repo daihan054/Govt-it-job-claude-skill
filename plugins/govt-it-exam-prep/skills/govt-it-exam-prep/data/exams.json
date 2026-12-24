@@ -1,0 +1,8202 @@
+[
+{
+"name": "CAAB Assistant programmer 04-12-26",
+"org": "CAAB",
+"family": "Other govt / autonomous",
+"date": "2026-12-04",
+"taker": "",
+"mcq": 80,
+"written": 0,
+"mcq_topics": {
+"bangla": 20,
+"english": 20,
+"gk": 20,
+"math": 20
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Engineer (IT) 28.11.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-11-28",
+"taker": "CTI",
+"mcq": 0,
+"written": 19,
+"mcq_topics": {},
+"written_topics": {
+"cloud-computing": 3,
+"computer-network-security": 3,
+"math": 3,
+"computer-networks": 2,
+"operating-system": 2,
+"ai-and-ml": 1,
+"computer-fundamental": 1,
+"database": 1,
+"english": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Assistant Maintenance Engineer 28-11-2026",
+"org": "",
+"family": "Employer not named",
+"date": "2026-11-28",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 19,
+"math": 15,
+"computer-fundamental": 14,
+"operating-system": 13,
+"gk": 10,
+"computer-network-security": 7,
+"cloud-computing": 5,
+"microprocessor-and-computer-architecture": 5,
+"ai-and-ml": 4,
+"software-engineering": 3,
+"database": 2,
+"algorithm": 1,
+"dld": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined bank Assistant Programmer / Senior Officer (Assistant Programmer) 31-10-2026",
+"org": "Combined bank",
+"family": "Bank & financial",
+"date": "2026-10-31",
+"taker": "",
+"mcq": 0,
+"written": 21,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 4,
+"math": 4,
+"database": 2,
+"english": 2,
+"web-technology": 2,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Combined Bank Assistant Programmer 31.10.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-10-31",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"math": 14,
+"database": 12,
+"gk": 10,
+"operating-system": 10,
+"computer-networks": 8,
+"software-engineering": 8,
+"algorithm": 7,
+"data-structure": 7,
+"c-programming": 5,
+"ai-and-ml": 4,
+"oop": 4,
+"dld": 3,
+"microprocessor-and-computer-architecture": 3,
+"computer-network-security": 2,
+"web-technology": 2,
+"cloud-computing": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer/Assistant Maintenance Engineer 29-10-2026",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2026-10-29",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"bangla": 20,
+"english": 20,
+"gk": 19,
+"ai-and-ml": 7,
+"electrical-and-electronics": 7,
+"c-programming": 6,
+"algorithm": 3,
+"computer-fundamental": 3,
+"computer-networks": 2,
+"data-structure": 2,
+"database": 2,
+"programming-languages": 2,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"dld": 1,
+"math": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Senior Officer (ANE/ANSE) 16.10.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-10-16",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 35,
+"math": 15,
+"computer-network-security": 11,
+"gk": 7,
+"web-technology": 6,
+"ai-and-ml": 3,
+"computer-fundamental": 3,
+"database": 3,
+"dld": 3,
+"microprocessor-and-computer-architecture": 3,
+"operating-system": 3,
+"software-engineering": 3,
+"cloud-computing": 2,
+"algorithm": 1,
+"data-structure": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Network Engineer 16-10-2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-10-16",
+"taker": "",
+"mcq": 0,
+"written": 26,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 10,
+"gk": 7,
+"computer-network-security": 4,
+"operating-system": 3,
+"bangla": 1,
+"database": 1
+}
+},
+{
+"name": "BPDB Assistant Engineer CSE 09-10-2026",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2026-10-09",
+"taker": "",
+"mcq": 20,
+"written": 12,
+"mcq_topics": {
+"bangla": 6,
+"math": 6,
+"english": 4,
+"gk": 4
+},
+"written_topics": {
+"computer-networks": 2,
+"electrical-and-electronics": 2,
+"ai-and-ml": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BUET Msc 03.10.2026",
+"org": "BUET Msc",
+"family": "Education & research",
+"date": "2026-10-03",
+"taker": "BUET",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 2,
+"algorithm": 2,
+"database": 2,
+"microprocessor-and-computer-architecture": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"dld": 1,
+"math": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BSCCPL Assistant Maintenance Engineer 21-08-2026 (BUET)",
+"org": "BSCCPL",
+"family": "Education & research",
+"date": "2026-08-21",
+"taker": "",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 2,
+"database": 1
+}
+},
+{
+"name": "BEPRC Assistant Programmer 08.08.2026",
+"org": "BEPRC",
+"family": "Other govt / autonomous",
+"date": "2026-08-08",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 2,
+"database": 2,
+"microprocessor-and-computer-architecture": 1,
+"computer-network-security": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined Bank Officer (IT) 27.07.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-07-27",
+"taker": "",
+"mcq": 92,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 12,
+"math": 11,
+"english": 10,
+"computer-networks": 8,
+"gk": 8,
+"microprocessor-and-computer-architecture": 7,
+"computer-network-security": 5,
+"oop": 5,
+"dld": 4,
+"electrical-and-electronics": 4,
+"web-technology": 3,
+"bangla": 2,
+"data-structure": 2,
+"database": 2,
+"operating-system": 2,
+"software-engineering": 2,
+"ai-and-ml": 1,
+"c-programming": 1,
+"cloud-computing": 1,
+"ms-office": 1,
+"programming-languages": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 25.07.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-07-25",
+"taker": "",
+"mcq": 41,
+"written": 0,
+"mcq_topics": {
+"english": 10,
+"gk": 8,
+"computer-network-security": 4,
+"math": 4,
+"computer-fundamental": 3,
+"dld": 3,
+"bangla": 2,
+"operating-system": 2,
+"ai-and-ml": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Assistant Programmer - Department of Immigration & Passports 15.07.2026",
+"org": "",
+"family": "Employer not named",
+"date": "2026-07-15",
+"taker": "",
+"mcq": 0,
+"written": 26,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 5,
+"english": 4,
+"computer-network-security": 4,
+"computer-fundamental": 3,
+"gk": 3,
+"database": 2,
+"software-engineering": 2,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "NPCBL Sub-Assistant Engineer (Cyber Security Analyst) 11.07.2026",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2026-07-11",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 7,
+"computer-networks": 5,
+"english": 2,
+"bangla": 1,
+"cloud-computing": 1,
+"gk": 1
+}
+},
+{
+"name": "ICB Securities Trading Company Limited Assistant Programmer 27.06.2026 debug it",
+"org": "ICB Securities Trading Company Limited",
+"family": "Bank & financial",
+"date": "2026-06-27",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"english": 3,
+"math": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "RAKUB Assistant Network Engineer 05-06-2026",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2026-06-05",
+"taker": "",
+"mcq": 0,
+"written": 15,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 6,
+"operating-system": 3,
+"ai-and-ml": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+}
+},
+{
+"name": "Senior Officer (IT) (Job ID 10225) 22.05.2026",
+"org": "",
+"family": "Employer not named",
+"date": "2026-05-22",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"computer-network-security": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"compiler-and-toc": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 22.05.2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-05-22",
+"taker": "",
+"mcq": 45,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 11,
+"database": 6,
+"english": 6,
+"computer-network-security": 5,
+"ai-and-ml": 2,
+"c-programming": 2,
+"computer-fundamental": 2,
+"dld": 2,
+"data-structure": 1,
+"gk": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1,
+"programming-languages": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Officer (IT) 09.05.2026 debug it",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-05-09",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 5,
+"computer-networks": 2,
+"microprocessor-and-computer-architecture": 2,
+"computer-fundamental": 1,
+"ai-and-ml": 1,
+"cloud-computing": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined Bank Officer (IT) 03.01.2026 debug it",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026-01-03",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"computer-network-security": 2,
+"software-engineering": 2,
+"compiler-and-toc": 1,
+"cloud-computing": 1,
+"operating-system": 1
+}
+},
+{
+"name": "current affairs: Dec 2026 Bangladesh bank cyberattack alerts",
+"org": "current affairs: Dec 2026 Bangladesh bank cyberattack alerts",
+"family": "Practice set (not a real exam)",
+"date": "2026",
+"taker": "",
+"mcq": 2,
+"written": 5,
+"mcq_topics": {
+"computer-network-security": 2
+},
+"written_topics": {
+"computer-network-security": 5
+}
+},
+{
+"name": "Senior Officer (IT) 2026",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 30,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 11,
+"database": 6,
+"computer-network-security": 5,
+"dld": 4,
+"ai-and-ml": 2,
+"data-structure": 2
+},
+"written_topics": {}
+},
+{
+"name": "Officer (IT) 31 Jul 2026 bscs 03",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"database": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Officer (IT) 31 Jul 2026 bscs 02",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"dld": 2,
+"electrical-and-electronics": 2,
+"cloud-computing": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Officer (IT) 31 Jul 2026 bscs 01",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"gk": 5,
+"bangla": 1,
+"computer-networks": 1,
+"english": 1
+}
+},
+{
+"name": "Officer (IT) 2026 Preliminary Exam",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 59,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 14,
+"computer-network-security": 10,
+"microprocessor-and-computer-architecture": 5,
+"operating-system": 5,
+"software-engineering": 5,
+"database": 4,
+"dld": 4,
+"data-structure": 3,
+"web-technology": 3,
+"oop": 2,
+"ai-and-ml": 1,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1
+},
+"written_topics": {}
+},
+{
+"name": "Officer (IT) 2026",
+"org": "",
+"family": "Employer not named",
+"date": "2026",
+"taker": "",
+"mcq": 42,
+"written": 0,
+"mcq_topics": {
+"dld": 8,
+"microprocessor-and-computer-architecture": 8,
+"computer-networks": 7,
+"computer-network-security": 5,
+"operating-system": 5,
+"data-structure": 4,
+"database": 3,
+"computer-fundamental": 2
+},
+"written_topics": {}
+},
+{
+"name": "ICB Assistant Programmer 2017, Senior Officer (IT) 2026",
+"org": "ICB",
+"family": "Bank & financial",
+"date": "2026",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"database": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Officer (IT) 2026",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2026",
+"taker": "",
+"mcq": 10,
+"written": 0,
+"mcq_topics": {
+"oop": 5,
+"database": 2,
+"c-programming": 1,
+"programming-languages": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Assistant Director (ICT) 2026",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2026",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"math": 20,
+"software-engineering": 14,
+"computer-network-security": 9,
+"computer-networks": 9,
+"ai-and-ml": 8,
+"gk": 7,
+"oop": 6,
+"cloud-computing": 5,
+"operating-system": 5,
+"data-structure": 4,
+"algorithm": 3,
+"database": 3,
+"web-technology": 3,
+"c-programming": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"programming-languages": 1
+},
+"written_topics": {}
+},
+{
+"name": "BREB Assistant Programmer 21.12.2025",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2025-12-21",
+"taker": "",
+"mcq": 6,
+"written": 15,
+"mcq_topics": {
+"bangla": 2,
+"english": 2,
+"gk": 2
+},
+"written_topics": {
+"computer-fundamental": 4,
+"computer-network-security": 3,
+"bangla": 2,
+"operating-system": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"dld": 1
+}
+},
+{
+"name": "BARI Assistant Maintenance Engineer 15.11.2025",
+"org": "BARI",
+"family": "Other govt / autonomous",
+"date": "2025-11-15",
+"taker": "",
+"mcq": 0,
+"written": 53,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 15,
+"gk": 11,
+"database": 6,
+"operating-system": 6,
+"computer-fundamental": 3,
+"computer-network-security": 3,
+"dld": 2,
+"ai-and-ml": 1,
+"algorithm": 1,
+"data-structure": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 23.10.2025",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2025-10-23",
+"taker": "",
+"mcq": 60,
+"written": 0,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 13,
+"computer-networks": 7,
+"software-engineering": 7,
+"dld": 6,
+"operating-system": 6,
+"math": 4,
+"algorithm": 3,
+"computer-fundamental": 3,
+"data-structure": 3,
+"database": 3,
+"ai-and-ml": 1,
+"cloud-computing": 1,
+"compiler-and-toc": 1,
+"electrical-and-electronics": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "National Legal Aid Services Organization Assistant Maintenance Engineer 18.10.2025",
+"org": "National Legal Aid Services Organization",
+"family": "Other govt / autonomous",
+"date": "2025-10-18",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"electrical-and-electronics": 5,
+"ai-and-ml": 2,
+"computer-network-security": 2,
+"computer-fundamental": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BCC Assistant Programmer/Technical Writer/Assistant Network Engineer 18.10.2025",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2025-10-18",
+"taker": "",
+"mcq": 1,
+"written": 25,
+"mcq_topics": {
+"computer-networks": 1
+},
+"written_topics": {
+"computer-fundamental": 16,
+"computer-networks": 4,
+"bangla": 2,
+"english": 1,
+"math": 1,
+"programming-languages": 1
+}
+},
+{
+"name": "BCC Assistant Programmer/Technical Writer 18.10.2025",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2025-10-18",
+"taker": "",
+"mcq": 0,
+"written": 2,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"database": 1
+}
+},
+{
+"name": "BCC Assistant Programmer 18.10.2025",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2025-10-18",
+"taker": "BCC",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"c-programming": 2,
+"web-technology": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BCC Assistant Network Engineer 18.10.2025",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2025-10-18",
+"taker": "BCC",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"computer-network-security": 1
+}
+},
+{
+"name": "DPDC Assistant Engineer (ICT) 17.10.2025",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2025-10-17",
+"taker": "",
+"mcq": 9,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 3,
+"database": 2,
+"computer-network-security": 1,
+"data-structure": 1,
+"dld": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "DPDC Assistant Engineer (CSE) 17.10.2025",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2025-10-17",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"algorithm": 2,
+"database": 2,
+"c-programming": 1,
+"dld": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 17.10.2025",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2025-10-17",
+"taker": "E-Zone",
+"mcq": 25,
+"written": 15,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 7,
+"dld": 5,
+"computer-networks": 3,
+"data-structure": 3,
+"ai-and-ml": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"database": 1,
+"math": 1,
+"operating-system": 1
+},
+"written_topics": {
+"algorithm": 3,
+"ai-and-ml": 2,
+"operating-system": 2,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "49th Special BCS (Information and Communication Technology) 10.10.2025",
+"org": "49th Special BCS (Information and Communication Technology)",
+"family": "BPSC / Ministry",
+"date": "2025-10-10",
+"taker": "",
+"mcq": 99,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 12,
+"electrical-and-electronics": 12,
+"microprocessor-and-computer-architecture": 10,
+"dld": 9,
+"data-structure": 8,
+"ai-and-ml": 7,
+"database": 7,
+"software-engineering": 7,
+"algorithm": 6,
+"operating-system": 6,
+"oop": 4,
+"c-programming": 3,
+"math": 3,
+"computer-network-security": 2,
+"gk": 2,
+"computer-fundamental": 1
+},
+"written_topics": {}
+},
+{
+"name": "BARC Programmer 04.10.2025",
+"org": "BARC",
+"family": "Education & research",
+"date": "2025-10-04",
+"taker": "BARC",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"math": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Satellite Company Limited Assistant Engineer (CSE) 23.08.2025",
+"org": "Bangladesh Satellite Company Limited",
+"family": "Telecom & ICT",
+"date": "2025-08-23",
+"taker": "BUET",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-networks": 1,
+"database": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Bridge Authority Assistant Programmer 12.07.2025",
+"org": "Bangladesh Bridge Authority",
+"family": "Other govt / autonomous",
+"date": "2025-07-12",
+"taker": "IBA",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 6,
+"computer-networks": 4,
+"c-programming": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "BBA Assistant Programmer 12.07.2025",
+"org": "BBA",
+"family": "Other govt / autonomous",
+"date": "2025-07-12",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"database": 2,
+"computer-networks": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BBA Assistant Maintenance Engineer 12.07.2025",
+"org": "BBA",
+"family": "Other govt / autonomous",
+"date": "2025-07-12",
+"taker": "BUET",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"computer-fundamental": 1
+}
+},
+{
+"name": "Dhaka WASA Assistant Maintenance Engineer (Network) 04.07.2025",
+"org": "Dhaka WASA",
+"family": "Other govt / autonomous",
+"date": "2025-07-04",
+"taker": "BUET",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"electrical-and-electronics": 4,
+"computer-network-security": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "DPDC Junior Assistant Manager 27.06.2025",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2025-06-27",
+"taker": "BUET",
+"mcq": 1,
+"written": 6,
+"mcq_topics": {
+"computer-networks": 1
+},
+"written_topics": {
+"ai-and-ml": 2,
+"programming-languages": 2,
+"algorithm": 1,
+"computer-networks": 1
+}
+},
+{
+"name": "DPDC Junior Assistant Manager (JAM) 27.06.2025",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2025-06-27",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 2,
+"computer-networks": 2,
+"c-programming": 1,
+"computer-network-security": 1
+}
+},
+{
+"name": "DPDC Assistant Manager (ICT) 27.06.2025",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2025-06-27",
+"taker": "BUET",
+"mcq": 14,
+"written": 23,
+"mcq_topics": {
+"bangla": 4,
+"english": 4,
+"gk": 4,
+"math": 2
+},
+"written_topics": {
+"gk": 4,
+"math": 4,
+"computer-networks": 2,
+"algorithm": 2,
+"bangla": 2,
+"c-programming": 2,
+"ai-and-ml": 1,
+"data-structure": 1,
+"database": 1,
+"electrical-and-electronics": 1,
+"english": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BUET Assistant Programmer 21.06.2025",
+"org": "BUET",
+"family": "Education & research",
+"date": "2025-06-21",
+"taker": "BUET",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "DESCO Sub-Assistant Engineer 20.06.2025",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2025-06-20",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"operating-system": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Maintenance Engineer 30.05.2025",
+"org": "BPSC (Ministry of Power, Energy & Mineral Resources)",
+"family": "BPSC / Ministry",
+"date": "2025-05-30",
+"taker": "BPSC",
+"mcq": 0,
+"written": 19,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"database": 3,
+"ai-and-ml": 2,
+"algorithm": 2,
+"data-structure": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BPSC (Ministry of Power, Energy & Mineral Resources) Assistant Director (ICT) (CS/CSE) 29.05.2025",
+"org": "BPSC (Ministry of Power, Energy & Mineral Resources)",
+"family": "BPSC / Ministry",
+"date": "2025-05-29",
+"taker": "",
+"mcq": 0,
+"written": 39,
+"mcq_topics": {},
+"written_topics": {
+"gk": 8,
+"bangla": 5,
+"operating-system": 4,
+"english": 4,
+"computer-networks": 3,
+"dld": 3,
+"database": 3,
+"ai-and-ml": 2,
+"computer-fundamental": 2,
+"computer-network-security": 1,
+"algorithm": 1,
+"c-programming": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+}
+},
+{
+"name": "BPSC (Ministry) Network/Website Manager (CSE) 21.05.2025",
+"org": "BPSC (Ministry)",
+"family": "BPSC / Ministry",
+"date": "2025-05-21",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BPSC (Ministry of Food) Network/Website Manager (ICT) 21.05.2025",
+"org": "BPSC (Ministry of Food)",
+"family": "BPSC / Ministry",
+"date": "2025-05-21",
+"taker": "",
+"mcq": 0,
+"written": 41,
+"mcq_topics": {},
+"written_topics": {
+"gk": 19,
+"bangla": 5,
+"english": 4,
+"ai-and-ml": 3,
+"microprocessor-and-computer-architecture": 2,
+"operating-system": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC (Ministry of Food) Network/Website Manager (CSE) 21.05.2025",
+"org": "BPSC (Ministry of Food)",
+"family": "BPSC / Ministry",
+"date": "2025-05-21",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 3,
+"algorithm": 2,
+"computer-network-security": 2,
+"computer-networks": 2,
+"database": 2,
+"ai-and-ml": 1,
+"c-programming": 1,
+"dld": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Cadet College (Combined) Lecturer ICT 11.05.2025",
+"org": "Cadet College (Combined)",
+"family": "Other govt / autonomous",
+"date": "2025-05-11",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "Rural Power Company Limited (RPCL) Sub-Assistant Engineer 25.04.2025",
+"org": "Rural Power Company Limited (RPCL)",
+"family": "Power & energy",
+"date": "2025-04-25",
+"taker": "BUET",
+"mcq": 37,
+"written": 0,
+"mcq_topics": {
+"english": 10,
+"math": 10,
+"gk": 9,
+"bangla": 6,
+"electrical-and-electronics": 1,
+"mechanical-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer 25.04.2025",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2025-04-25",
+"taker": "BPSC",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"database": 1
+},
+"written_topics": {}
+},
+{
+"name": "Islami Bank PLC Senior Officer (Network/System) 14.03.2025",
+"org": "Islami Bank PLC",
+"family": "Bank & financial",
+"date": "2025-03-14",
+"taker": "BUET",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 1,
+"computer-networks": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Islami Bank PLC Quality Assurance (QA) Engineer 14.03.2025",
+"org": "Islami Bank PLC Quality Assurance (QA)",
+"family": "Bank & financial",
+"date": "2025-03-14",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"database": 2,
+"oop": 2,
+"software-engineering": 2
+}
+},
+{
+"name": "BREB Assistant Programmer (AP) 21.02.2025",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2025-02-21",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 3,
+"database": 2,
+"c-programming": 2,
+"computer-networks": 2,
+"english": 2,
+"algorithm": 1,
+"computer-fundamental": 1,
+"gk": 1
+}
+},
+{
+"name": "BCIC Assistant Programmer 14.02.2025",
+"org": "BCIC",
+"family": "Other govt / autonomous",
+"date": "2025-02-14",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"oop": 2,
+"operating-system": 2,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Director (ICT) 07.02.2025",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2025-02-07",
+"taker": "DU",
+"mcq": 48,
+"written": 11,
+"mcq_topics": {
+"database": 6,
+"electrical-and-electronics": 6,
+"gk": 6,
+"computer-network-security": 5,
+"math": 5,
+"data-structure": 4,
+"algorithm": 2,
+"c-programming": 2,
+"dld": 2,
+"oop": 2,
+"operating-system": 2,
+"software-engineering": 2,
+"web-technology": 2,
+"cloud-computing": 1,
+"computer-networks": 1
+},
+"written_topics": {
+"computer-networks": 2,
+"english": 2,
+"math": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Senior Officer (IT) 2025",
+"org": "",
+"family": "Employer not named",
+"date": "2025",
+"taker": "",
+"mcq": 12,
+"written": 0,
+"mcq_topics": {
+"dld": 5,
+"operating-system": 4,
+"microprocessor-and-computer-architecture": 2,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "IFIC Bank Officer IT 2025",
+"org": "IFIC Bank",
+"family": "Bank & financial",
+"date": "2025",
+"taker": "IFIC",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 2025",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2025",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Assistant Director (ICT) 2025 habib collection 1",
+"org": "Bangladesh Bank",
+"family": "Practice set (not a real exam)",
+"date": "2025",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Director (ICT) 2025",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2025",
+"taker": "",
+"mcq": 4,
+"written": 0,
+"mcq_topics": {
+"database": 4
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Submarine Cables PLC (BSCPLC) Assistant Manager (Engineering) 13.12.2024",
+"org": "Bangladesh Submarine Cables PLC (BSCPLC)",
+"family": "Other govt / autonomous",
+"date": "2024-12-13",
+"taker": "BUET",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"ai-and-ml": 1,
+"c-programming": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 04.10.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-10-04",
+"taker": "ANZA",
+"mcq": 100,
+"written": 3,
+"mcq_topics": {
+"bangla": 10,
+"english": 10,
+"gk": 10,
+"math": 10,
+"data-structure": 8,
+"database": 8,
+"c-programming": 7,
+"ai-and-ml": 5,
+"dld": 5,
+"software-engineering": 5,
+"computer-network-security": 4,
+"oop": 4,
+"operating-system": 4,
+"compiler-and-toc": 3,
+"computer-networks": 3,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"computer-fundamental": 1
+},
+"written_topics": {
+"computer-fundamental": 1,
+"computer-networks": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Combined Bank Officer (IT) 04.10.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-10-04",
+"taker": "BIBM",
+"mcq": 104,
+"written": 0,
+"mcq_topics": {
+"bangla": 10,
+"english": 10,
+"gk": 10,
+"math": 10,
+"database": 9,
+"data-structure": 8,
+"c-programming": 7,
+"dld": 6,
+"ai-and-ml": 5,
+"compiler-and-toc": 5,
+"software-engineering": 5,
+"computer-network-security": 4,
+"oop": 4,
+"operating-system": 4,
+"computer-networks": 3,
+"microprocessor-and-computer-architecture": 3,
+"algorithm": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined 2 Bank (Sonali & Janata) Officer IT 04.10.2024",
+"org": "Combined 2 Bank (Sonali & Janata)",
+"family": "Bank & financial",
+"date": "2024-10-04",
+"taker": "BIBM",
+"mcq": 0,
+"written": 28,
+"mcq_topics": {},
+"written_topics": {
+"gk": 10,
+"english": 2,
+"algorithm": 2,
+"bangla": 2,
+"data-structure": 2,
+"math": 2,
+"oop": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BKSP Assistant Programmer 13.07.2024",
+"org": "BKSP",
+"family": "Other govt / autonomous",
+"date": "2024-07-13",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"web-technology": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "18th NTRCA - College Lecturer (ICT) 13.07.2024",
+"org": "18th NTRCA - College",
+"family": "Other govt / autonomous",
+"date": "2024-07-13",
+"taker": "",
+"mcq": 0,
+"written": 20,
+"mcq_topics": {},
+"written_topics": {
+"data-structure": 3,
+"database": 3,
+"operating-system": 3,
+"c-programming": 2,
+"computer-networks": 2,
+"oop": 2,
+"software-engineering": 2,
+"web-technology": 2,
+"algorithm": 1
+}
+},
+{
+"name": "18th NTRCA Assistant Teacher (ICT) 12.07.2024",
+"org": "18th NTRCA",
+"family": "Other govt / autonomous",
+"date": "2024-07-12",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"dld": 5,
+"microprocessor-and-computer-architecture": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Bangladesh Institute of Development Studies (BIDS) Programmer 06.07.2024",
+"org": "Bangladesh Institute of Development Studies (BIDS)",
+"family": "Education & research",
+"date": "2024-07-06",
+"taker": "BUET",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"data-structure": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Oil Gas Mineral Corporation (PetroBangla) Assistant Manager (CSE/IT) 31.06.2024",
+"org": "Bangladesh Oil Gas Mineral Corporation (PetroBangla)",
+"family": "Power & energy",
+"date": "2024-06-31",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Petrobangla Sub-Assistant Engineer 07.06.2024",
+"org": "Petrobangla",
+"family": "Power & energy",
+"date": "2024-06-07",
+"taker": "BUET",
+"mcq": 7,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 2,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"ms-office": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Titas Gas Sub-Assistant Engineer 24.05.2024",
+"org": "Titas Gas",
+"family": "Power & energy",
+"date": "2024-05-24",
+"taker": "BUET",
+"mcq": 28,
+"written": 0,
+"mcq_topics": {
+"bangla": 5,
+"gk": 5,
+"math": 5,
+"english": 4,
+"computer-fundamental": 2,
+"data-structure": 2,
+"c-programming": 1,
+"database": 1,
+"ms-office": 1,
+"operating-system": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Titas Gas Assistant Engineer (CSE) 24.05.2024",
+"org": "Titas Gas",
+"family": "Power & energy",
+"date": "2024-05-24",
+"taker": "BUET",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"data-structure": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"database": 1,
+"dld": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Jamuna Oil Company Ltd. Junior Officer (MIS & IT) 23.05.2024",
+"org": "Jamuna Oil Company Ltd.",
+"family": "Other govt / autonomous",
+"date": "2024-05-23",
+"taker": "JOCL",
+"mcq": 3,
+"written": 27,
+"mcq_topics": {
+"computer-networks": 1,
+"database": 1,
+"dld": 1
+},
+"written_topics": {
+"computer-fundamental": 13,
+"dld": 3,
+"operating-system": 3,
+"ai-and-ml": 1,
+"algorithm": 1,
+"bangla": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"oop": 1,
+"programming-languages": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "PGCB Assistant Engineer (CSE) 17.05.2024",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2024-05-17",
+"taker": "BUET",
+"mcq": 0,
+"written": 34,
+"mcq_topics": {},
+"written_topics": {
+"gk": 14,
+"math": 4,
+"bangla": 3,
+"english": 3,
+"computer-network-security": 2,
+"software-engineering": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 17.05.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-05-17",
+"taker": "BIBM",
+"mcq": 36,
+"written": 22,
+"mcq_topics": {
+"gk": 8,
+"computer-networks": 7,
+"bangla": 5,
+"web-technology": 4,
+"oop": 3,
+"english": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"database": 1,
+"math": 1,
+"operating-system": 1,
+"programming-languages": 1
+},
+"written_topics": {
+"gk": 5,
+"computer-networks": 4,
+"bangla": 2,
+"english": 2,
+"software-engineering": 2,
+"ai-and-ml": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (ICT) 17.05.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-05-17",
+"taker": "ANZA",
+"mcq": 31,
+"written": 0,
+"mcq_topics": {
+"bangla": 18,
+"gk": 8,
+"english": 2,
+"computer-fundamental": 1,
+"dld": 1,
+"ms-office": 1
+},
+"written_topics": {}
+},
+{
+"name": "NSDA Assistant Maintenance Engineer 11.05.2024",
+"org": "NSDA",
+"family": "Education & research",
+"date": "2024-05-11",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"c-programming": 1,
+"computer-fundamental": 1
+}
+},
+{
+"name": "Financial Reporting Council Bangladesh Junior IT Manager 10.05.2024",
+"org": "Financial Reporting Council Bangladesh",
+"family": "Other govt / autonomous",
+"date": "2024-05-10",
+"taker": "FRCB",
+"mcq": 1,
+"written": 3,
+"mcq_topics": {
+"computer-networks": 1
+},
+"written_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"oop": 1
+}
+},
+{
+"name": "Financial Reporting Council Bangladesh Assistant Programmer 10.05.2024",
+"org": "Financial Reporting Council Bangladesh",
+"family": "Other govt / autonomous",
+"date": "2024-05-10",
+"taker": "FRCB",
+"mcq": 1,
+"written": 3,
+"mcq_topics": {
+"database": 1
+},
+"written_topics": {
+"computer-networks": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "BPDB Assistant Engineer (ICT) 10.05.2024",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2024-05-10",
+"taker": "BUET",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"algorithm": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPDB Assistant Engineer (CSE) 10.05.2024",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2024-05-10",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"dld": 2,
+"computer-networks": 1,
+"ai-and-ml": 1,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"database": 1,
+"electrical-and-electronics": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BARI Assistant Maintenance Engineer 10.05.2024",
+"org": "BARI",
+"family": "Other govt / autonomous",
+"date": "2024-05-10",
+"taker": "",
+"mcq": 0,
+"written": 23,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 9,
+"microprocessor-and-computer-architecture": 5,
+"operating-system": 4,
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"math": 1
+}
+},
+{
+"name": "PGCB Assistant Engineer (CSE) 05.04.2024",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2024-04-05",
+"taker": "BUET",
+"mcq": 76,
+"written": 0,
+"mcq_topics": {
+"gk": 28,
+"english": 19,
+"bangla": 17,
+"math": 9,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"dld": 1
+},
+"written_topics": {}
+},
+{
+"name": "BTCL - Junior Assistant Manager ( Technical) 05.04.2024",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2024-04-05",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"dld": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"math": 1
+}
+},
+{
+"name": "BR-Powergen Assistant Engineer 29.03.2024",
+"org": "BR-Powergen",
+"family": "Power & energy",
+"date": "2024-03-29",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BGDCL Assistant Manager (CSE) 15.03.2024",
+"org": "BGDCL",
+"family": "Power & energy",
+"date": "2024-03-15",
+"taker": "BUET",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"data-structure": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BGDCL (Bakhrabad Gas) Assistant Engineer 15.03.2024",
+"org": "BGDCL (Bakhrabad Gas)",
+"family": "Power & energy",
+"date": "2024-03-15",
+"taker": "BUET",
+"mcq": 8,
+"written": 0,
+"mcq_topics": {
+"data-structure": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "NSDA Programmer 10.03.2024",
+"org": "NSDA",
+"family": "Education & research",
+"date": "2024-03-10",
+"taker": "NSDA",
+"mcq": 1,
+"written": 9,
+"mcq_topics": {
+"english": 1
+},
+"written_topics": {
+"computer-network-security": 3,
+"ai-and-ml": 1,
+"bangla": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "NSDA Assistant Programmer 10.03.2024",
+"org": "NSDA",
+"family": "Education & research",
+"date": "2024-03-10",
+"taker": "NSDA",
+"mcq": 1,
+"written": 5,
+"mcq_topics": {
+"computer-networks": 1
+},
+"written_topics": {
+"computer-networks": 4,
+"algorithm": 1
+}
+},
+{
+"name": "North-West Power Generation Company Limited Assistant Manager (ICT) 24.02.2024",
+"org": "North-West Power Generation Company Limited",
+"family": "Power & energy",
+"date": "2024-02-24",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 5,
+"ai-and-ml": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "Combined Bank Assistant Maintenance Engineer/ Assistant Engineer (IT) 24.02.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-02-24",
+"taker": "BIBM",
+"mcq": 0,
+"written": 18,
+"mcq_topics": {},
+"written_topics": {
+"math": 4,
+"computer-network-security": 3,
+"computer-fundamental": 2,
+"computer-networks": 2,
+"english": 2,
+"bangla": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BRiCM Assistant Maintenance Engineer 24.02.2024",
+"org": "BRiCM",
+"family": "Other govt / autonomous",
+"date": "2024-02-24",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 7,
+"bangla": 2,
+"electrical-and-electronics": 2,
+"software-engineering": 1,
+"dld": 1,
+"math": 1
+}
+},
+{
+"name": "Sonali Bank PLC Assistant Database Administrator 23.02.2024",
+"org": "Sonali Bank PLC",
+"family": "Bank & financial",
+"date": "2024-02-23",
+"taker": "",
+"mcq": 0,
+"written": 24,
+"mcq_topics": {},
+"written_topics": {
+"gk": 7,
+"database": 4,
+"microprocessor-and-computer-architecture": 2,
+"bangla": 2,
+"dld": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"english": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Combined Bank Assistant Programmer 15.02.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-02-15",
+"taker": "ANZA",
+"mcq": 51,
+"written": 15,
+"mcq_topics": {
+"bangla": 8,
+"c-programming": 6,
+"gk": 6,
+"computer-fundamental": 5,
+"data-structure": 5,
+"english": 5,
+"math": 4,
+"computer-networks": 3,
+"database": 2,
+"oop": 2,
+"ai-and-ml": 1,
+"algorithm": 1,
+"dld": 1,
+"ms-office": 1,
+"operating-system": 1
+},
+"written_topics": {
+"oop": 3,
+"ai-and-ml": 2,
+"computer-fundamental": 2,
+"computer-networks": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"data-structure": 1
+}
+},
+{
+"name": "Combined Bank Assistant Programmer 09.02.2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024-02-09",
+"taker": "BIBM",
+"mcq": 42,
+"written": 15,
+"mcq_topics": {
+"bangla": 8,
+"c-programming": 6,
+"gk": 6,
+"english": 5,
+"data-structure": 4,
+"math": 4,
+"computer-fundamental": 3,
+"computer-networks": 2,
+"oop": 2,
+"ai-and-ml": 1,
+"algorithm": 1
+},
+"written_topics": {
+"math": 4,
+"c-programming": 3,
+"english": 2,
+"bangla": 1,
+"data-structure": 1,
+"database": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer 09.02.2024",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2024-02-09",
+"taker": "BPSC",
+"mcq": 0,
+"written": 37,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 9,
+"ai-and-ml": 6,
+"computer-networks": 5,
+"computer-fundamental": 4,
+"software-engineering": 3,
+"c-programming": 2,
+"oop": 2,
+"programming-languages": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1
+}
+},
+{
+"name": "Bangladesh Planning Commission Assistant Programmer 03.02.2024",
+"org": "Bangladesh Planning Commission",
+"family": "Other govt / autonomous",
+"date": "2024-02-03",
+"taker": "BPSC",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"c-programming": 1
+}
+},
+{
+"name": "NWPGCL Assistant Manager (ICT) 12.01.2024",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2024-01-12",
+"taker": "BUET",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"software-engineering": 1
+}
+},
+{
+"name": "ICB Standard Aptitude Test (SAT) Assistant Programmer 01.01.2024",
+"org": "ICB Standard Aptitude Test (SAT)",
+"family": "Bank & financial",
+"date": "2024-01-01",
+"taker": "FBS, DU",
+"mcq": 0,
+"written": 2,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 1,
+"computer-networks": 1
+}
+},
+{
+"name": "ICB Asset Management Company Ltd. Assistant Programmer 01.01.2024",
+"org": "ICB Asset Management Company Ltd.",
+"family": "Bank & financial",
+"date": "2024-01-01",
+"taker": "FBS, DU",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 2,
+"algorithm": 2,
+"compiler-and-toc": 1,
+"computer-networks": 1,
+"oop": 1,
+"operating-system": 1,
+"programming-languages": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Passport Office Assistant Programmer 2024",
+"org": "Passport Office",
+"family": "Other govt / autonomous",
+"date": "2024",
+"taker": "",
+"mcq": 0,
+"written": 44,
+"mcq_topics": {},
+"written_topics": {
+"gk": 13,
+"bangla": 5,
+"computer-networks": 5,
+"english": 4,
+"algorithm": 3,
+"microprocessor-and-computer-architecture": 3,
+"cloud-computing": 2,
+"image-processing": 2,
+"web-technology": 2,
+"computer-network-security": 1,
+"database": 1,
+"math": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Officer (IT) 2024",
+"org": "",
+"family": "Employer not named",
+"date": "2024",
+"taker": "",
+"mcq": 4,
+"written": 0,
+"mcq_topics": {
+"c-programming": 4
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Officer (IT) 2024",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2024",
+"taker": "",
+"mcq": 17,
+"written": 0,
+"mcq_topics": {
+"data-structure": 6,
+"operating-system": 3,
+"software-engineering": 3,
+"computer-network-security": 2,
+"algorithm": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Senior Officer (IT), Grade-9 (Job ID-25104) 2024",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2024",
+"taker": "",
+"mcq": 0,
+"written": 24,
+"mcq_topics": {},
+"written_topics": {
+"gk": 5,
+"bangla": 2,
+"computer-networks": 2,
+"data-structure": 2,
+"english": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"cloud-computing": 1,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"database": 1,
+"dld": 1,
+"oop": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Combined Bank Assistant Maintenance Engineer/ Assistant Hardware Engineer 23.11.2023",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2023-11-23",
+"taker": "BIBM",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"math": 3,
+"computer-fundamental": 2,
+"english": 2,
+"microprocessor-and-computer-architecture": 2,
+"bangla": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BCC Assistant Programmer 11.11.2023",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2023-11-11",
+"taker": "",
+"mcq": 24,
+"written": 48,
+"mcq_topics": {
+"database": 6,
+"c-programming": 5,
+"oop": 5,
+"data-structure": 4,
+"ai-and-ml": 2,
+"web-technology": 2
+},
+"written_topics": {
+"computer-networks": 6,
+"oop": 6,
+"computer-network-security": 5,
+"database": 5,
+"c-programming": 4,
+"gk": 4,
+"ai-and-ml": 3,
+"bangla": 3,
+"web-technology": 3,
+"algorithm": 2,
+"data-structure": 2,
+"english": 2,
+"math": 2,
+"computer-fundamental": 1
+}
+},
+{
+"name": "Rupali Bank Ltd. Assistant Network Engineer 04.11.2023",
+"org": "Rupali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2023-11-04",
+"taker": "MIST",
+"mcq": 0,
+"written": 22,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 7,
+"gk": 5,
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"database": 2,
+"bangla": 1,
+"c-programming": 1,
+"english": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "RAKUB Assistant Network System Engineer 03.11.2023",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2023-11-03",
+"taker": "BIBM",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"database": 1,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BEPZA Programmer 03.11.2023",
+"org": "BEPZA",
+"family": "Other govt / autonomous",
+"date": "2023-11-03",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BITAC Assistant Programmer 27.10.2023",
+"org": "BITAC",
+"family": "Other govt / autonomous",
+"date": "2023-10-27",
+"taker": "BUTEX",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 2,
+"oop": 1,
+"c-programming": 1,
+"compiler-and-toc": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Officer (IT) 14.10.2023",
+"org": "Sonali & Janata Bank",
+"family": "Bank & financial",
+"date": "2023-10-14",
+"taker": "MIST",
+"mcq": 0,
+"written": 19,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"gk": 4,
+"computer-network-security": 3,
+"bangla": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"english": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 13.10.2023",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2023-10-13",
+"taker": "MIST",
+"mcq": 0,
+"written": 21,
+"mcq_topics": {},
+"written_topics": {
+"gk": 5,
+"database": 4,
+"computer-networks": 3,
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"microprocessor-and-computer-architecture": 2,
+"ai-and-ml": 1,
+"bangla": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Sheikh Kamal IT Training & Incubation Center Assistant Programmer/Instructor 04.08.2023",
+"org": "Sheikh Kamal",
+"family": "Other govt / autonomous",
+"date": "2023-08-04",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-fundamental": 1,
+"english": 1
+}
+},
+{
+"name": "BARC Programmer 04.08.2023",
+"org": "BARC",
+"family": "Education & research",
+"date": "2023-08-04",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 3,
+"math": 2,
+"c-programming": 1,
+"computer-networks": 1
+}
+},
+{
+"name": "BPSC (Multiple Ministry) Assistant Programmer (ICT) 19.07.2023",
+"org": "BPSC (Multiple Ministry)",
+"family": "BPSC / Ministry",
+"date": "2023-07-19",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"operating-system": 4,
+"c-programming": 2,
+"dld": 2,
+"oop": 2,
+"algorithm": 1,
+"compiler-and-toc": 1,
+"database": 1
+}
+},
+{
+"name": "BPSC (Multiple Ministry) Assistant Programmer (CSE) 19.07.2023",
+"org": "BPSC (Multiple Ministry)",
+"family": "BPSC / Ministry",
+"date": "2023-07-19",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"algorithm": 3,
+"compiler-and-toc": 2,
+"data-structure": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined Bank Assistant Programmer 09.06.2023",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2023-06-09",
+"taker": "",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"english": 2,
+"algorithm": 1,
+"bangla": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "WZPGCL Assistant Engineer (CSE) 27.05.2023",
+"org": "WZPGCL",
+"family": "Other govt / autonomous",
+"date": "2023-05-27",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 2,
+"data-structure": 2,
+"database": 2,
+"computer-networks": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "See WZPGCL, Assistant Engineer (CSE), Exam 27.05.2023]** *[Sonali Bank PLC Assistant Database Administrator 23.02.2024",
+"org": "See WZPGCL",
+"family": "Bank & financial",
+"date": "2023-05-27",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"database": 1
+}
+},
+{
+"name": "NPCBL Executive Trainee (Software) 26.05.2023",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2023-05-26",
+"taker": "IBA",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"gk": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Sheikh Hasina National Institute of Youth Development Instructor ICT 20.05.2023",
+"org": "Sheikh Hasina National Institute of Youth Development",
+"family": "Education & research",
+"date": "2023-05-20",
+"taker": "",
+"mcq": 0,
+"written": 24,
+"mcq_topics": {},
+"written_topics": {
+"gk": 6,
+"bangla": 4,
+"english": 3,
+"oop": 2,
+"c-programming": 2,
+"database": 2,
+"software-engineering": 2,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"data-structure": 1
+}
+},
+{
+"name": "DESCO Sub-Assistant Engineer 20.05.2023",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2023-05-20",
+"taker": "DESCO",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 1,
+"data-structure": 1,
+"microprocessor-and-computer-architecture": 1,
+"computer-fundamental": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "DESCO Assistant Engineer 20.05.2023",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2023-05-20",
+"taker": "DESCO",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Livestock Research Institute Assistant Maintenance Engineer 20.05.2023",
+"org": "Bangladesh Livestock Research Institute",
+"family": "Education & research",
+"date": "2023-05-20",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"database": 2,
+"dld": 2,
+"data-structure": 1,
+"algorithm": 1,
+"electrical-and-electronics": 1,
+"oop": 1
+}
+},
+{
+"name": "Pubali Bank Limited Software Quality Assurance 18.03.2023",
+"org": "Pubali Bank Limited Software Quality Assurance",
+"family": "Bank & financial",
+"date": "2023-03-18",
+"taker": "",
+"mcq": 5,
+"written": 1,
+"mcq_topics": {
+"software-engineering": 5
+},
+"written_topics": {
+"software-engineering": 1
+}
+},
+{
+"name": "Pubali Bank Limited Hardware Engineer 18.03.2023",
+"org": "Pubali Bank Limited Hardware",
+"family": "Bank & financial",
+"date": "2023-03-18",
+"taker": "",
+"mcq": 5,
+"written": 7,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 3,
+"computer-fundamental": 1,
+"operating-system": 1
+},
+"written_topics": {
+"computer-networks": 2,
+"operating-system": 2,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BPDB Assistant Engineer (CSE) 24.02.2023",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2023-02-24",
+"taker": "BUET",
+"mcq": 26,
+"written": 14,
+"mcq_topics": {
+"gk": 14,
+"english": 7,
+"ai-and-ml": 1,
+"bangla": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"electrical-and-electronics": 1
+},
+"written_topics": {
+"algorithm": 2,
+"compiler-and-toc": 2,
+"operating-system": 2,
+"ai-and-ml": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"math": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BIWTA Assistant Engineer (CSE) 24.02.2023",
+"org": "BIWTA",
+"family": "Other govt / autonomous",
+"date": "2023-02-24",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"computer-networks": 1,
+"ai-and-ml": 1,
+"database": 1,
+"dld": 1,
+"math": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BREB Assistant Programmer 18.02.2023",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2023-02-18",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"computer-networks": 2,
+"english": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 04.02.2023",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2023-02-04",
+"taker": "BIBM",
+"mcq": 25,
+"written": 14,
+"mcq_topics": {
+"cloud-computing": 5,
+"database": 5,
+"computer-networks": 4,
+"gk": 4,
+"dld": 2,
+"computer-network-security": 1,
+"electrical-and-electronics": 1,
+"math": 1,
+"operating-system": 1,
+"software-engineering": 1
+},
+"written_topics": {
+"math": 4,
+"computer-networks": 3,
+"cloud-computing": 2,
+"software-engineering": 2,
+"computer-fundamental": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Programmer 03.02.2023",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2023-02-03",
+"taker": "BIBM",
+"mcq": 25,
+"written": 14,
+"mcq_topics": {
+"algorithm": 5,
+"c-programming": 4,
+"data-structure": 4,
+"computer-networks": 3,
+"gk": 2,
+"oop": 2,
+"database": 1,
+"math": 1,
+"operating-system": 1,
+"programming-languages": 1,
+"software-engineering": 1
+},
+"written_topics": {
+"math": 4,
+"computer-network-security": 2,
+"bangla": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"english": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "EGCB Sub-Divisional Engineer (ICT) 28.01.2023",
+"org": "EGCB Sub-Divisional",
+"family": "Power & energy",
+"date": "2023-01-28",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 2,
+"computer-network-security": 1,
+"computer-networks": 1,
+"software-engineering": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Dhaka Mass Transit Company Limited (DMTCL) Assistant Engineer (ICT) 27.01.2023",
+"org": "Dhaka Mass Transit Company Limited (DMTCL)",
+"family": "Other govt / autonomous",
+"date": "2023-01-27",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"algorithm": 1,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BAPEX Assistant General Manager (ICT) 20.01.2023",
+"org": "BAPEX",
+"family": "Power & energy",
+"date": "2023-01-20",
+"taker": "BUET",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1
+}
+},
+{
+"name": "Teletalk Assistant Manager (IT) 2023",
+"org": "Teletalk",
+"family": "Telecom & ICT",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 3,
+"software-engineering": 1,
+"algorithm": 1,
+"c-programming": 1,
+"database": 1,
+"dld": 1,
+"math": 1
+}
+},
+{
+"name": "Sylhet Gas Field Limited (SGFL) Assistant Engineer (IT) 2023",
+"org": "Sylhet Gas Field Limited (SGFL)",
+"family": "Power & energy",
+"date": "2023",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"database": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"math": 1,
+"operating-system": 1
+}
+},
+{
+"name": "NPCBL Executive Trainee (Software) 2023",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2023",
+"taker": "",
+"mcq": 42,
+"written": 0,
+"mcq_topics": {
+"c-programming": 7,
+"data-structure": 6,
+"gk": 6,
+"algorithm": 4,
+"database": 4,
+"operating-system": 4,
+"oop": 3,
+"bangla": 2,
+"computer-networks": 2,
+"english": 2,
+"dld": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "NPCBL 2023",
+"org": "NPCBL 2023",
+"family": "Power & energy",
+"date": "2023",
+"taker": "",
+"mcq": 8,
+"written": 0,
+"mcq_topics": {
+"c-programming": 4,
+"algorithm": 1,
+"data-structure": 1,
+"database": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "NPCBL (Software) 2023",
+"org": "NPCBL (Software) 2023",
+"family": "Power & energy",
+"date": "2023",
+"taker": "",
+"mcq": 6,
+"written": 0,
+"mcq_topics": {
+"database": 3,
+"oop": 2,
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "Mongla Port Authority Assistant Programmer 2023",
+"org": "Mongla Port Authority",
+"family": "Other govt / autonomous",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"computer-network-security": 2,
+"ai-and-ml": 1,
+"c-programming": 1
+}
+},
+{
+"name": "Ministry of Land Assistant Maintenance Engineer 2023",
+"org": "Ministry of Land",
+"family": "BPSC / Ministry",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 19,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 5,
+"gk": 5,
+"math": 3,
+"computer-network-security": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Milk Vita Assistant Manager (CSE/MIS) 2023",
+"org": "Milk Vita",
+"family": "Other govt / autonomous",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"database": 2,
+"ai-and-ml": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BTCL Assistant Manager (Technical) 2023",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2023",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 1,
+"ai-and-ml": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BREB Assistant Programmer 2023",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2023",
+"taker": "",
+"mcq": 20,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 6,
+"dld": 4,
+"algorithm": 2,
+"english": 2,
+"ai-and-ml": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"database": 1,
+"ms-office": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BAERA Assistant Engineer (CSE) 2023",
+"org": "BAERA",
+"family": "Other govt / autonomous",
+"date": "2023",
+"taker": "BUET",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 1
+}
+},
+{
+"name": "17th NTRCA Lecturer (ICT) (ICT) 2023",
+"org": "17th NTRCA",
+"family": "Other govt / autonomous",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 45,
+"mcq_topics": {},
+"written_topics": {
+"database": 9,
+"c-programming": 7,
+"operating-system": 7,
+"computer-networks": 5,
+"data-structure": 4,
+"oop": 4,
+"algorithm": 3,
+"software-engineering": 3,
+"web-technology": 3
+}
+},
+{
+"name": "17th NTRCA Lecturer (ICT) (CSE) 2023",
+"org": "17th NTRCA",
+"family": "Other govt / autonomous",
+"date": "2023",
+"taker": "",
+"mcq": 0,
+"written": 40,
+"mcq_topics": {},
+"written_topics": {
+"database": 6,
+"c-programming": 5,
+"data-structure": 4,
+"operating-system": 4,
+"software-engineering": 4,
+"web-technology": 4,
+"algorithm": 3,
+"computer-networks": 3,
+"oop": 3,
+"computer-network-security": 2,
+"ai-and-ml": 1,
+"cloud-computing": 1
+}
+},
+{
+"name": "Petrobangla; Assistant Engineer 16/12/2022",
+"org": "Petrobangla;",
+"family": "Power & energy",
+"date": "2022-12-16",
+"taker": "",
+"mcq": 12,
+"written": 0,
+"mcq_topics": {
+"bangla": 5,
+"math": 4,
+"english": 2,
+"gk": 1
+},
+"written_topics": {}
+},
+{
+"name": "BKSP Assistant Programmer 03.12.2022",
+"org": "BKSP",
+"family": "Other govt / autonomous",
+"date": "2022-12-03",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"c-programming": 2,
+"oop": 2,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Water Supply and Sewerage Authority (WASA); Assistant Programmer 25.11.2022",
+"org": "Water Supply and Sewerage Authority (WASA);",
+"family": "Other govt / autonomous",
+"date": "2022-11-25",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"database": 2,
+"computer-networks": 1,
+"c-programming": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BIWTA; Assistant Programmer 25.11.2022",
+"org": "BIWTA;",
+"family": "Other govt / autonomous",
+"date": "2022-11-25",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 3,
+"software-engineering": 2,
+"data-structure": 1,
+"database": 1
+}
+},
+{
+"name": "BPSC Instructor 31.10.2022",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2022-10-31",
+"taker": "",
+"mcq": 96,
+"written": 0,
+"mcq_topics": {
+"gk": 51,
+"bangla": 20,
+"english": 17,
+"math": 5,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"computer-networks": 1
+},
+"written_topics": {}
+},
+{
+"name": "BDCCL; Assistant Manager (Cloud) 14/10/2022",
+"org": "BDCCL;",
+"family": "Other govt / autonomous",
+"date": "2022-10-14",
+"taker": "",
+"mcq": 14,
+"written": 11,
+"mcq_topics": {
+"math": 6,
+"bangla": 4,
+"english": 3,
+"computer-networks": 1
+},
+"written_topics": {
+"cloud-computing": 3,
+"computer-fundamental": 3,
+"c-programming": 2,
+"database": 2,
+"ai-and-ml": 1
+}
+},
+{
+"name": "BDCCL Assistant Manager (Cyber Security) 14.10.2022",
+"org": "BDCCL",
+"family": "Other govt / autonomous",
+"date": "2022-10-14",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 6,
+"cloud-computing": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Software Assistant Programmer 13.10.2022",
+"org": "Software",
+"family": "Other govt / autonomous",
+"date": "2022-10-13",
+"taker": "",
+"mcq": 0,
+"written": 36,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 11,
+"gk": 10,
+"bangla": 6,
+"english": 5,
+"web-technology": 2,
+"computer-networks": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BPSC Sub-Assistant Maintenance Engineer 13.10.2022",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2022-10-13",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 3,
+"computer-networks": 3,
+"web-technology": 3,
+"microprocessor-and-computer-architecture": 2,
+"data-structure": 1,
+"math": 1
+}
+},
+{
+"name": "BPSC (Ministry) Assistant Programmer 21.09.2022",
+"org": "BPSC (Ministry)",
+"family": "BPSC / Ministry",
+"date": "2022-09-21",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"bangla": 21,
+"english": 20,
+"gk": 19,
+"electrical-and-electronics": 12,
+"computer-fundamental": 6,
+"computer-networks": 4,
+"c-programming": 3,
+"database": 3,
+"algorithm": 2,
+"computer-network-security": 2,
+"dld": 2,
+"oop": 2,
+"operating-system": 2,
+"math": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Petrobangla Assistant Manager (IT) 16.09.2022",
+"org": "Petrobangla",
+"family": "Power & energy",
+"date": "2022-09-16",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 3,
+"electrical-and-electronics": 2,
+"computer-networks": 1,
+"dld": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "DESCO Sub-Assistant Engineer (CSE) 16.09.2022",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2022-09-16",
+"taker": "DPI",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 3,
+"dld": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BPSC (Ministry of Home Affairs) Senior Computer Operator (ICT) 13.09.2022",
+"org": "BPSC (Ministry of Home Affairs)",
+"family": "BPSC / Ministry",
+"date": "2022-09-13",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"database": 5,
+"data-structure": 2,
+"oop": 2,
+"software-engineering": 2,
+"computer-fundamental": 1
+}
+},
+{
+"name": "BPSC (Ministry of Home Affairs) Senior Computer Operator (CSE) 13.09.2022",
+"org": "BPSC (Ministry of Home Affairs)",
+"family": "BPSC / Ministry",
+"date": "2022-09-13",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"dld": 2,
+"microprocessor-and-computer-architecture": 2,
+"software-engineering": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"electrical-and-electronics": 1,
+"operating-system": 1
+}
+},
+{
+"name": "DESCO Assistant Engineer (CSE) 10.09.2022",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2022-09-10",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"computer-network-security": 2,
+"c-programming": 2,
+"algorithm": 1,
+"dld": 1
+}
+},
+{
+"name": "BARC Data Entry Officer 10.09.2022",
+"org": "BARC",
+"family": "Education & research",
+"date": "2022-09-10",
+"taker": "",
+"mcq": 0,
+"written": 15,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 3,
+"computer-networks": 3,
+"ai-and-ml": 2,
+"bangla": 2,
+"english": 2,
+"math": 2,
+"oop": 1
+}
+},
+{
+"name": "BARI Assistant Maintenance Engineer 26.08.2022",
+"org": "BARI",
+"family": "Other govt / autonomous",
+"date": "2022-08-26",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"oop": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "MGMCL Assistant Manager (ICT) 20.05.2022",
+"org": "MGMCL",
+"family": "Other govt / autonomous",
+"date": "2022-05-20",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"operating-system": 2,
+"web-technology": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1
+}
+},
+{
+"name": "BPSC (Ministry of Home Affairs) Assistant Engineer 17.05.2022",
+"org": "BPSC (Ministry of Home Affairs)",
+"family": "BPSC / Ministry",
+"date": "2022-05-17",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 7,
+"software-engineering": 3,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1,
+"web-technology": 1
+}
+},
+{
+"name": "NSDA Assistant Programmer 04.03.2022",
+"org": "NSDA",
+"family": "Education & research",
+"date": "2022-03-04",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"gk": 4,
+"c-programming": 3,
+"bangla": 2,
+"computer-networks": 2,
+"english": 2,
+"database": 1
+}
+},
+{
+"name": "NSDA Assistant Maintenance Engineer 04.03.2022",
+"org": "NSDA",
+"family": "Education & research",
+"date": "2022-03-04",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 6,
+"bangla": 2,
+"computer-network-security": 1,
+"english": 1
+}
+},
+{
+"name": "BPSC (Ministry of Agriculture) Assistant Programmer 15.02.2022",
+"org": "BPSC (Ministry of Agriculture)",
+"family": "BPSC / Ministry",
+"date": "2022-02-15",
+"taker": "",
+"mcq": 0,
+"written": 34,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 7,
+"computer-networks": 5,
+"database": 5,
+"microprocessor-and-computer-architecture": 3,
+"ai-and-ml": 2,
+"computer-fundamental": 2,
+"software-engineering": 2,
+"compiler-and-toc": 1,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"dld": 1,
+"oop": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "NPCBL Assistant Engineer 07/01/2022",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2022-01-07",
+"taker": "",
+"mcq": 10,
+"written": 0,
+"mcq_topics": {
+"gk": 6,
+"bangla": 2,
+"english": 2
+},
+"written_topics": {}
+},
+{
+"name": "BCPCL Assistant Engineer 07/01/2022",
+"org": "BCPCL",
+"family": "Other govt / autonomous",
+"date": "2022-01-07",
+"taker": "",
+"mcq": 9,
+"written": 0,
+"mcq_topics": {
+"gk": 9
+},
+"written_topics": {}
+},
+{
+"name": "Telephone Shilpa Sangstha Ltd. (TSS) Assistant Programmer 2022",
+"org": "Telephone Shilpa Sangstha Ltd. (TSS)",
+"family": "Telecom & ICT",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-network-security": 1,
+"algorithm": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Ltd. Assistant Database Administrator 2022",
+"org": "Sonali & Janata Bank Ltd.",
+"family": "Bank & financial",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"database": 6,
+"c-programming": 1,
+"bangla": 1,
+"data-structure": 1,
+"english": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Senior Officer (IT) 2025 (2022 based)",
+"org": "",
+"family": "Employer not named",
+"date": "2022",
+"taker": "",
+"mcq": 18,
+"written": 0,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 9,
+"algorithm": 3,
+"data-structure": 3,
+"database": 3
+},
+"written_topics": {}
+},
+{
+"name": "SPCB Sub-Assistant Programmer 2022",
+"org": "SPCB",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 3,
+"c-programming": 2,
+"computer-fundamental": 2,
+"oop": 2,
+"operating-system": 2,
+"data-structure": 1
+}
+},
+{
+"name": "RPGCL Assistant Manager (ICT) 2022",
+"org": "RPGCL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 2,
+"operating-system": 2,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-network-security": 1
+}
+},
+{
+"name": "RPGCL Assistant Engineer 2022",
+"org": "RPGCL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "MIST",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"english": 1
+},
+"written_topics": {}
+},
+{
+"name": "Pubali Bank Limited; Assistant Engineer (SD) 2022",
+"org": "Pubali Bank Limited;",
+"family": "Bank & financial",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 4,
+"database": 2,
+"oop": 2,
+"c-programming": 1,
+"web-technology": 1
+}
+},
+{
+"name": "NWPGCL Junior Assistant Manager (IT) 2022",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "NPCBL Junior Assistant Manager (ICT) 2022",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"dld": 3,
+"computer-fundamental": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"gk": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "NPCBL Executive Trainee (IT) 2022",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"algorithm": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Microcredit Regulatory Authority (MRA) Assistant Maintenance Engineer 2022",
+"org": "Microcredit Regulatory Authority (MRA)",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"computer-networks": 2,
+"microprocessor-and-computer-architecture": 2,
+"software-engineering": 1,
+"dld": 1
+}
+},
+{
+"name": "IDRA Assistant Network Administrator 2022",
+"org": "IDRA",
+"family": "Bank & financial",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"computer-fundamental": 1
+}
+},
+{
+"name": "GTCL Assistant Engineer (CSE) 2022",
+"org": "GTCL",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 1,
+"ai-and-ml": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1
+}
+},
+{
+"name": "EGCB Sub-Assistant Engineer (ICT) 2022",
+"org": "EGCB",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 10,
+"written": 0,
+"mcq_topics": {
+"gk": 7,
+"electrical-and-electronics": 3
+},
+"written_topics": {}
+},
+{
+"name": "EGCB Assistant Engineer (ICT) 2022",
+"org": "EGCB",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 1,
+"math": 1
+},
+"written_topics": {}
+},
+{
+"name": "EGCB Assistant Engineer (CSE) 2022",
+"org": "EGCB",
+"family": "Power & energy",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"dld": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "CAAB Programmer 2022",
+"org": "CAAB",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"database": 1
+}
+},
+{
+"name": "CAAB Assistant Programmer (AP) 2022",
+"org": "CAAB",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"computer-networks": 2,
+"dld": 2,
+"oop": 2,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"database": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "CAAB Assistant Maintenance Engineer (AME) 2022",
+"org": "CAAB",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 2,
+"computer-networks": 1,
+"c-programming": 1,
+"dld": 1
+}
+},
+{
+"name": "BWMRI Assistant Maintenance Engineer 2022",
+"org": "BWMRI",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 40,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 11,
+"math": 10,
+"english": 9,
+"gk": 7,
+"computer-fundamental": 2,
+"computer-networks": 1
+}
+},
+{
+"name": "BTRC Assistant Director (Technical) 2022",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2022",
+"taker": "MIST",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"english": 1
+},
+"written_topics": {}
+},
+{
+"name": "BTCL Junior Assistant Manager 2022",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BTCL Junior Assistant Manager (JAM) 2022",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2022",
+"taker": "BUET",
+"mcq": 43,
+"written": 0,
+"mcq_topics": {
+"english": 15,
+"gk": 12,
+"electrical-and-electronics": 5,
+"bangla": 4,
+"computer-fundamental": 3,
+"mechanical-engineering": 3,
+"computer-networks": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer 2022",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2022",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer 2022",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2022",
+"taker": "",
+"mcq": 7,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 3,
+"algorithm": 2,
+"dld": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC (Ministry) Assistant Maintenance Engineer 2022",
+"org": "BPSC (Ministry)",
+"family": "BPSC / Ministry",
+"date": "2022",
+"taker": "",
+"mcq": 101,
+"written": 0,
+"mcq_topics": {
+"english": 21,
+"gk": 20,
+"bangla": 19,
+"electrical-and-electronics": 13,
+"computer-networks": 10,
+"algorithm": 5,
+"computer-fundamental": 3,
+"data-structure": 3,
+"dld": 2,
+"ai-and-ml": 1,
+"cloud-computing": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC (Ministry of Home Affairs) Assistant Database Administrator (ICT) 2022",
+"org": "BPSC (Ministry of Home Affairs)",
+"family": "BPSC / Ministry",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 33,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 20,
+"image-processing": 3,
+"c-programming": 2,
+"computer-fundamental": 2,
+"compiler-and-toc": 1,
+"algorithm": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC (Ministry of Home Affairs) Assistant Database Administrator (CSE) 2022",
+"org": "BPSC (Ministry of Home Affairs)",
+"family": "BPSC / Ministry",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 45,
+"mcq_topics": {},
+"written_topics": {
+"gk": 18,
+"bangla": 6,
+"english": 5,
+"algorithm": 3,
+"dld": 3,
+"computer-fundamental": 2,
+"computer-networks": 2,
+"database": 2,
+"c-programming": 1,
+"computer-network-security": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BOF Assistant Programmer 2022",
+"org": "BOF",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "MIST",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"english": 4,
+"bangla": 3,
+"c-programming": 2,
+"computer-network-security": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+}
+},
+{
+"name": "BICIC Assistant Programmer 2022",
+"org": "BICIC",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 3,
+"dld": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BDCCL Assistant Manager (Transmission) 2022",
+"org": "BDCCL",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "BUET",
+"mcq": 30,
+"written": 0,
+"mcq_topics": {
+"electrical-and-electronics": 15,
+"gk": 9,
+"dld": 4,
+"computer-networks": 1,
+"english": 1
+},
+"written_topics": {}
+},
+{
+"name": "BDCCL Assistant Engineer (Network) 2022",
+"org": "BDCCL",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"data-structure": 1,
+"database": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BDCCL 2022",
+"org": "BDCCL 2022",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "",
+"mcq": 3,
+"written": 0,
+"mcq_topics": {
+"dld": 3
+},
+"written_topics": {}
+},
+{
+"name": "BCIC Assistant Programmer 2022",
+"org": "BCIC",
+"family": "Other govt / autonomous",
+"date": "2022",
+"taker": "BUET",
+"mcq": 47,
+"written": 0,
+"mcq_topics": {
+"gk": 13,
+"bangla": 10,
+"english": 10,
+"math": 10,
+"computer-fundamental": 3,
+"computer-networks": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC (Security Services Division) Assistant Maintenance Engineer 15.12.2021",
+"org": "BPSC (Security Services Division)",
+"family": "BPSC / Ministry",
+"date": "2021-12-15",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"dld": 3,
+"computer-networks": 2,
+"algorithm": 2,
+"database": 2,
+"operating-system": 2,
+"computer-network-security": 1,
+"oop": 1
+}
+},
+{
+"name": "BPSC (Security Services Division) Assistant Programmer 13.12.2021",
+"org": "BPSC (Security Services Division)",
+"family": "BPSC / Ministry",
+"date": "2021-12-13",
+"taker": "",
+"mcq": 0,
+"written": 18,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"algorithm": 2,
+"database": 2,
+"operating-system": 2,
+"ai-and-ml": 1,
+"c-programming": 1,
+"cloud-computing": 1,
+"data-structure": 1,
+"dld": 1,
+"image-processing": 1,
+"math": 1,
+"web-technology": 1
+}
+},
+{
+"name": "NWPGCL Assistant Engineer (IT) 03.12.2021",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2021-12-03",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "SPCBL Assistant Maintenance Engineer 20.11.2021",
+"org": "SPCBL",
+"family": "Other govt / autonomous",
+"date": "2021-11-20",
+"taker": "",
+"mcq": 0,
+"written": 15,
+"mcq_topics": {},
+"written_topics": {
+"dld": 3,
+"computer-networks": 3,
+"microprocessor-and-computer-architecture": 2,
+"computer-network-security": 2,
+"database": 2,
+"computer-fundamental": 1,
+"electrical-and-electronics": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BGDCL (Bakhrabad Gas) Assistant Engineer (CSE) 19.11.2021",
+"org": "BGDCL (Bakhrabad Gas)",
+"family": "Power & energy",
+"date": "2021-11-19",
+"taker": "BUET",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 2,
+"computer-networks": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"database": 1,
+"dld": 1,
+"english": 1
+}
+},
+{
+"name": "APSCL Assistant Engineer (ICT/MIS) 12.11.2021",
+"org": "APSCL",
+"family": "Power & energy",
+"date": "2021-11-12",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Sonali, Janata & Rupali Bank Ltd. Senior Officer (AHE) / Assistant Engineer (IT)/ Assistant Maintenance Engineer 25.10.2021",
+"org": "Sonali, Janata & Rupali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2021-10-25",
+"taker": "",
+"mcq": 98,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 11,
+"bangla": 10,
+"english": 10,
+"gk": 10,
+"math": 10,
+"database": 9,
+"microprocessor-and-computer-architecture": 8,
+"algorithm": 7,
+"computer-fundamental": 5,
+"operating-system": 5,
+"c-programming": 3,
+"data-structure": 2,
+"dld": 2,
+"oop": 2,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "RAKUB Programmer (PO) 12.10.2021",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2021-10-12",
+"taker": "",
+"mcq": 0,
+"written": 19,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 4,
+"data-structure": 3,
+"bangla": 2,
+"microprocessor-and-computer-architecture": 2,
+"oop": 2,
+"computer-network-security": 1,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"database": 1,
+"english": 1,
+"gk": 1
+}
+},
+{
+"name": "RAKUB Network System Engineer (PO) 10.10.2021",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2021-10-10",
+"taker": "",
+"mcq": 0,
+"written": 24,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 18,
+"bangla": 2,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"english": 1,
+"gk": 1
+}
+},
+{
+"name": "National Security Intelligence (NSI) Assistant Programmer 08.10.2021",
+"org": "National Security Intelligence (NSI)",
+"family": "Other govt / autonomous",
+"date": "2021-10-08",
+"taker": "",
+"mcq": 76,
+"written": 0,
+"mcq_topics": {
+"bangla": 20,
+"english": 20,
+"math": 20,
+"gk": 13,
+"computer-fundamental": 2,
+"computer-network-security": 1
+},
+"written_topics": {}
+},
+{
+"name": "JGTDSL Assistant Engineer (CSE) 08.10.2021",
+"org": "JGTDSL",
+"family": "Power & energy",
+"date": "2021-10-08",
+"taker": "",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"compiler-and-toc": 2,
+"ai-and-ml": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"electrical-and-electronics": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "RAKUB Maintenance Engineer (PO) 05.10.2021",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2021-10-05",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 3,
+"bangla": 2,
+"computer-networks": 2,
+"database": 2,
+"computer-network-security": 1,
+"ai-and-ml": 1,
+"algorithm": 1,
+"dld": 1,
+"english": 1,
+"gk": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+}
+},
+{
+"name": "PGCB Sub-Assistant Engineer (CSE) 30.09.2021",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2021-09-30",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"web-technology": 2,
+"compiler-and-toc": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "PGCB Assistant Engineer (CSE) 30.09.2021",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2021-09-30",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 2,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "Sonali and Janata Bank Assistant Database Administrator 25-09-2021",
+"org": "Sonali and Janata Bank",
+"family": "Bank & financial",
+"date": "2021-09-25",
+"taker": "",
+"mcq": 97,
+"written": 0,
+"mcq_topics": {
+"database": 45,
+"bangla": 10,
+"english": 10,
+"math": 10,
+"gk": 9,
+"microprocessor-and-computer-architecture": 3,
+"computer-network-security": 2,
+"computer-networks": 2,
+"web-technology": 2,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"oop": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank and BDBL Senior Officer (IT) 25.09.2021",
+"org": "Sonali Bank and BDBL",
+"family": "Bank & financial",
+"date": "2021-09-25",
+"taker": "",
+"mcq": 102,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 19,
+"math": 11,
+"bangla": 10,
+"english": 10,
+"gk": 10,
+"microprocessor-and-computer-architecture": 9,
+"operating-system": 8,
+"database": 7,
+"programming-languages": 4,
+"computer-network-security": 3,
+"algorithm": 2,
+"electrical-and-electronics": 2,
+"software-engineering": 2,
+"web-technology": 2,
+"ai-and-ml": 1,
+"computer-fundamental": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "6 Banks & Financial Institutions Assistant Programmer 18.03.2021",
+"org": "6 Banks & Financial Institutions",
+"family": "Bank & financial",
+"date": "2021-03-18",
+"taker": "",
+"mcq": 85,
+"written": 0,
+"mcq_topics": {
+"english": 11,
+"bangla": 10,
+"c-programming": 10,
+"math": 10,
+"algorithm": 9,
+"gk": 9,
+"oop": 7,
+"data-structure": 5,
+"database": 5,
+"computer-networks": 3,
+"dld": 2,
+"compiler-and-toc": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "BCC Assistant Programmer 12.02.2021",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2021-02-12",
+"taker": "BUET",
+"mcq": 0,
+"written": 20,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"computer-fundamental": 4,
+"database": 3,
+"c-programming": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"data-structure": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Titas Gas Assistant Engineer (CSE) 2021",
+"org": "Titas Gas",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"database": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"computer-networks": 1,
+"dld": 1
+}
+},
+{
+"name": "Sonali Bank Ltd. Officer IT 2021",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 18,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"database": 3,
+"bangla": 2,
+"c-programming": 2,
+"algorithm": 2,
+"computer-network-security": 2,
+"english": 1,
+"gk": 1
+}
+},
+{
+"name": "Senior Officer (IT) 2021",
+"org": "",
+"family": "Employer not named",
+"date": "2021",
+"taker": "",
+"mcq": 8,
+"written": 0,
+"mcq_topics": {
+"database": 4,
+"computer-network-security": 2,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "SGFL Assistant General Engineer 2021",
+"org": "SGFL",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"compiler-and-toc": 2,
+"dld": 2,
+"operating-system": 2,
+"software-engineering": 1,
+"ai-and-ml": 1,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Rupali Bank Ltd. Assistant Network Engineer (ANE) 2021",
+"org": "Rupali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "",
+"mcq": 27,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 16,
+"computer-network-security": 2,
+"dld": 2,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"computer-fundamental": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "Rupali Bank Limited Assistant Network Engineer (ANE) 2021",
+"org": "Rupali Bank Limited",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "CTI",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"database": 2,
+"bangla": 1,
+"c-programming": 1,
+"data-structure": 1,
+"dld": 1,
+"english": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "PGCL Sub Assistant Engineer (CSE) 2021",
+"org": "PGCL Sub",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"database": 2,
+"operating-system": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"computer-networks": 1
+}
+},
+{
+"name": "PGCB Sub-Assistant Engineer (Computer) 2021",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 8,
+"written": 0,
+"mcq_topics": {
+"english": 5,
+"bangla": 3
+},
+"written_topics": {}
+},
+{
+"name": "Northern Electricity Supply Company Limited (NESCO) Assistant Engineer (ICT) 2021",
+"org": "Northern Electricity Supply Company Limited (NESCO)",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 16,
+"written": 0,
+"mcq_topics": {
+"gk": 10,
+"bangla": 5,
+"english": 1
+},
+"written_topics": {}
+},
+{
+"name": "NRCC Assistant Programmer 2021",
+"org": "NRCC",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"algorithm": 1,
+"computer-networks": 1,
+"database": 1
+}
+},
+{
+"name": "NESCO Junior Assistant Manager (ICT) 2021",
+"org": "NESCO",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 2,
+"computer-network-security": 1,
+"data-structure": 1,
+"database": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "NESCO Assistant Manager (ICT) 2021",
+"org": "NESCO",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"data-structure": 2,
+"operating-system": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Janata Bank Assistant System Administrator 2021",
+"org": "Janata Bank",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 5,
+"bangla": 2,
+"compiler-and-toc": 1,
+"database": 1,
+"algorithm": 1,
+"computer-networks": 1,
+"english": 1,
+"gk": 1,
+"oop": 1
+}
+},
+{
+"name": "DMLC Assistant Teacher (ICT) 2021",
+"org": "DMLC",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 5,
+"computer-networks": 3,
+"microprocessor-and-computer-architecture": 2,
+"dld": 2,
+"computer-network-security": 1
+}
+},
+{
+"name": "Combined 6 Bank Assistant Programmer 2021",
+"org": "Combined 6 Bank",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"algorithm": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BTRC Sub-Assistant Director (Technical) 2021",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2021",
+"taker": "IBA",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"electrical-and-electronics": 3,
+"english": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BTRC Sub-Assistant Director (Tech.) 2021",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2021",
+"taker": "IBA",
+"mcq": 30,
+"written": 0,
+"mcq_topics": {
+"electrical-and-electronics": 9,
+"bangla": 5,
+"english": 5,
+"gk": 4,
+"math": 4,
+"microprocessor-and-computer-architecture": 2,
+"computer-networks": 1
+},
+"written_topics": {}
+},
+{
+"name": "BTRC Assistant Director (Technical) 2021",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2021",
+"taker": "IBA",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 3,
+"computer-networks": 2,
+"computer-fundamental": 1,
+"electrical-and-electronics": 1
+}
+},
+{
+"name": "BTCL Assistant Manager (Technical) 2021",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 6,
+"electrical-and-electronics": 5,
+"c-programming": 1
+}
+},
+{
+"name": "BSEC Assistant Director (MIS) 2021",
+"org": "BSEC",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "IBA",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 3,
+"web-technology": 1,
+"bangla": 1,
+"computer-networks": 1,
+"english": 1,
+"math": 1
+}
+},
+{
+"name": "BREB Junior Assistant Manager (ICT) 2021",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"electrical-and-electronics": 2,
+"gk": 2,
+"math": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"english": 1
+}
+},
+{
+"name": "BREB Assistant General Manager (O&M/E&C) 2021",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "",
+"mcq": 49,
+"written": 0,
+"mcq_topics": {
+"electrical-and-electronics": 11,
+"gk": 11,
+"computer-networks": 8,
+"english": 7,
+"bangla": 5,
+"computer-fundamental": 2,
+"ms-office": 2,
+"dld": 1,
+"math": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "BREB Assistant General Manager (IT) 2021",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"computer-network-security": 2,
+"electrical-and-electronics": 2,
+"c-programming": 1,
+"gk": 1,
+"math": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BREB Assistant Enforcement Coordinator 2021",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "",
+"mcq": 60,
+"written": 0,
+"mcq_topics": {
+"gk": 25,
+"math": 11,
+"english": 10,
+"bangla": 8,
+"computer-fundamental": 2,
+"dld": 2,
+"computer-networks": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Workshop Maintenance Engineer (CSE) 2021",
+"org": "BPSC Workshop",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 18,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"database": 3,
+"web-technology": 2,
+"algorithm": 2,
+"c-programming": 2,
+"data-structure": 2,
+"software-engineering": 2,
+"computer-network-security": 1
+}
+},
+{
+"name": "BPSC Sub-Assistant Engineer (Ministry of Food) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"math": 3,
+"c-programming": 2,
+"computer-networks": 2,
+"data-structure": 2,
+"dld": 2,
+"software-engineering": 2,
+"algorithm": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BPSC Sub-Assistant Engineer (Ministry of Agriculture) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 21,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 4,
+"computer-networks": 4,
+"database": 4,
+"dld": 3,
+"math": 2,
+"c-programming": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC Senior Instructor (MEW) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 100,
+"written": 0,
+"mcq_topics": {
+"mechanical-engineering": 36,
+"bangla": 20,
+"gk": 20,
+"english": 19,
+"computer-fundamental": 3,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Ministry of Women and Children Affairs Computer Trainer 2021",
+"org": "BPSC Ministry of Women and Children Affairs",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 46,
+"mcq_topics": {},
+"written_topics": {
+"gk": 10,
+"english": 9,
+"computer-fundamental": 7,
+"bangla": 7,
+"math": 5,
+"computer-networks": 2,
+"computer-network-security": 1,
+"database": 1,
+"dld": 1,
+"image-processing": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BPSC Ministry of Women and Children Affairs Assistant Programmer (CSE) 2021",
+"org": "BPSC Ministry of Women and Children Affairs",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 47,
+"mcq_topics": {},
+"written_topics": {
+"gk": 9,
+"bangla": 7,
+"english": 6,
+"math": 5,
+"computer-fundamental": 4,
+"computer-networks": 4,
+"operating-system": 4,
+"database": 2,
+"microprocessor-and-computer-architecture": 2,
+"oop": 2,
+"computer-network-security": 1,
+"data-structure": 1
+}
+},
+{
+"name": "BPSC Computer Operator 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 20,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 10,
+"computer-networks": 4,
+"computer-network-security": 2,
+"operating-system": 2,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "BPSC Assistant Programmer (Ministry of Health) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC Assistant Programmer (Ministry of Commerce) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 5,
+"c-programming": 2,
+"database": 2,
+"oop": 2,
+"operating-system": 2,
+"software-engineering": 2,
+"algorithm": 1,
+"computer-network-security": 1
+}
+},
+{
+"name": "BPSC Assistant Programmer (ICT Ministry) 2021",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 18,
+"mcq_topics": {},
+"written_topics": {
+"database": 3,
+"software-engineering": 3,
+"c-programming": 2,
+"computer-networks": 2,
+"web-technology": 2,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+}
+},
+{
+"name": "BPDB Assistant Engineer (CSE) 2021",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 2,
+"algorithm": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "BOF Assistant Engineer (EEE/ME/CSE) 2021",
+"org": "BOF",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 24,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 5,
+"gk": 5,
+"computer-networks": 3,
+"c-programming": 2,
+"computer-fundamental": 2,
+"english": 2,
+"math": 2,
+"cloud-computing": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "BMA Signal Assistant Engineer (Computer) 2021",
+"org": "BMA Signal",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"c-programming": 2,
+"electrical-and-electronics": 2,
+"data-structure": 1,
+"dld": 1
+}
+},
+{
+"name": "BITAC Assistant Maintenance Engineer (ICT) 2021",
+"org": "BITAC",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 4,
+"microprocessor-and-computer-architecture": 2,
+"operating-system": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"database": 1
+}
+},
+{
+"name": "BCC CA Monitoring System Project 2021",
+"org": "BCC CA Monitoring",
+"family": "Telecom & ICT",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"database": 2,
+"computer-fundamental": 1,
+"computer-network-security": 1
+}
+},
+{
+"name": "BAUST Assistant Programmer 2021",
+"org": "BAUST",
+"family": "Other govt / autonomous",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "6 Banks & Financial Institutions Assistant Programmer 2021",
+"org": "6 Banks & Financial Institutions",
+"family": "Bank & financial",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 3,
+"database": 2,
+"oop": 2,
+"compiler-and-toc": 1,
+"bangla": 1,
+"c-programming": 1,
+"data-structure": 1,
+"english": 1
+}
+},
+{
+"name": "41th BCS 2021",
+"org": "41th BCS 2021",
+"family": "BPSC / Ministry",
+"date": "2021",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"computer-networks": 2,
+"microprocessor-and-computer-architecture": 2,
+"software-engineering": 2,
+"database": 1,
+"gk": 1,
+"oop": 1
+}
+},
+{
+"name": "Sundharban Gas Assistant Programmer 2020",
+"org": "Sundharban Gas",
+"family": "Power & energy",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"c-programming": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Sonali, Janata and RAKUB Assistant Engineer (IT)/ Assistant Hardware Maintenance Engineer/ Assistant Maintenance Engineer 2020",
+"org": "Sonali, Janata and RAKUB",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 84,
+"written": 0,
+"mcq_topics": {
+"database": 15,
+"computer-networks": 14,
+"data-structure": 9,
+"c-programming": 7,
+"computer-network-security": 7,
+"dld": 7,
+"operating-system": 6,
+"microprocessor-and-computer-architecture": 5,
+"electrical-and-electronics": 3,
+"algorithm": 2,
+"oop": 2,
+"programming-languages": 2,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"math": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Ltd. Assistant Database Administrator 2020",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 89,
+"written": 0,
+"mcq_topics": {
+"database": 17,
+"gk": 12,
+"math": 11,
+"bangla": 10,
+"english": 10,
+"c-programming": 5,
+"data-structure": 5,
+"operating-system": 5,
+"computer-networks": 3,
+"oop": 3,
+"algorithm": 2,
+"dld": 2,
+"microprocessor-and-computer-architecture": 2,
+"programming-languages": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali & Janata Bank Officer (IT) 2020",
+"org": "Sonali & Janata Bank",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "DU",
+"mcq": 0,
+"written": 15,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"c-programming": 2,
+"computer-fundamental": 2,
+"computer-networks": 2,
+"database": 2,
+"data-structure": 1,
+"dld": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Ltd. Officer (IT) 2020",
+"org": "Sonali & Janata Bank Ltd.",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 86,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 17,
+"computer-fundamental": 14,
+"computer-network-security": 11,
+"operating-system": 8,
+"microprocessor-and-computer-architecture": 5,
+"database": 4,
+"dld": 4,
+"software-engineering": 4,
+"ai-and-ml": 3,
+"c-programming": 3,
+"data-structure": 3,
+"electrical-and-electronics": 3,
+"algorithm": 2,
+"cloud-computing": 1,
+"math": 1,
+"ms-office": 1,
+"programming-languages": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali & Janata Bank Ltd. Assistant Maintenance Engineer 2020",
+"org": "Sonali & Janata Bank Ltd.",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 37,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 15,
+"database": 7,
+"c-programming": 2,
+"data-structure": 2,
+"dld": 2,
+"algorithm": 1,
+"compiler-and-toc": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sadharan Bima Corporation Programmer/ Assistant Programmer/Assistant Maintenance Engineer 2020",
+"org": "Sadharan Bima Corporation",
+"family": "Other govt / autonomous",
+"date": "2020",
+"taker": "DU",
+"mcq": 0,
+"written": 2,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 1,
+"ai-and-ml": 1
+}
+},
+{
+"name": "RAKUB Assistant Database Administrator 2020",
+"org": "RAKUB",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "E-Zone",
+"mcq": 0,
+"written": 12,
+"mcq_topics": {},
+"written_topics": {
+"database": 12
+}
+},
+{
+"name": "PGCB Sub-Assistant Engineer (CSE) 2020",
+"org": "PGCB",
+"family": "Power & energy",
+"date": "2020",
+"taker": "BUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"operating-system": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"oop": 1
+}
+},
+{
+"name": "Officer (IT) 2020",
+"org": "",
+"family": "Employer not named",
+"date": "2020",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"dld": 1
+},
+"written_topics": {}
+},
+{
+"name": "National University Assistant Programmer 2020",
+"org": "National University",
+"family": "Education & research",
+"date": "2020",
+"taker": "DU",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"database": 3,
+"computer-networks": 2,
+"operating-system": 2,
+"c-programming": 1
+}
+},
+{
+"name": "NWPGCL Assistant Manager(ICT) 2020",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2020",
+"taker": "DPI",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"dld": 4,
+"computer-networks": 2,
+"data-structure": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"c-programming": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "NACTAR Assistant Instructor (ICT) 2020",
+"org": "NACTAR",
+"family": "Other govt / autonomous",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 1,
+"data-structure": 1
+}
+},
+{
+"name": "NACTAR AI (ICT) 2020",
+"org": "NACTAR AI",
+"family": "Other govt / autonomous",
+"date": "2020",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "Microcredit Regulatory Authority Assistant Maintenance Engineer 2020",
+"org": "Microcredit Regulatory Authority",
+"family": "Other govt / autonomous",
+"date": "2020",
+"taker": "BUET",
+"mcq": 0,
+"written": 26,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"dld": 3,
+"software-engineering": 3,
+"c-programming": 2,
+"database": 2,
+"microprocessor-and-computer-architecture": 2,
+"operating-system": 2,
+"compiler-and-toc": 1,
+"ai-and-ml": 1,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"math": 1
+}
+},
+{
+"name": "Janata Bank Ltd. Assistant Network Engineer (SO) 2020",
+"org": "Janata Bank Ltd.",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 39,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 14,
+"database": 7,
+"algorithm": 2,
+"c-programming": 2,
+"computer-network-security": 2,
+"data-structure": 2,
+"dld": 2,
+"web-technology": 2,
+"compiler-and-toc": 1,
+"computer-fundamental": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Janata Bank Ltd Senior Officer ( Assistant Network Engineer) 2020",
+"org": "Janata Bank Ltd",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"dld": 1
+}
+},
+{
+"name": "DPDC Junior Assistant Manager (ICT) 2020",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2020",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "DPDC ( Technical part) Junior Assistant Manager (ICT) 2020",
+"org": "DPDC",
+"family": "Power & energy",
+"date": "2020",
+"taker": "BUET",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"dld": 3,
+"computer-networks": 2,
+"operating-system": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"database": 1
+}
+},
+{
+"name": "Combined Bank Officer (IT) 2020",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 77,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 13,
+"gk": 11,
+"bangla": 10,
+"english": 9,
+"math": 7,
+"computer-networks": 5,
+"computer-network-security": 4,
+"operating-system": 4,
+"ai-and-ml": 3,
+"database": 3,
+"software-engineering": 3,
+"microprocessor-and-computer-architecture": 2,
+"c-programming": 1,
+"ms-office": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Programmer 2020",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 3,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined 4 Banks Assistant Programmer 2020",
+"org": "Combined 4 Banks",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "DU",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"computer-networks": 2,
+"database": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined 4 Bank Assistant Programmer (AP) 2020",
+"org": "Combined 4 Bank",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "DU",
+"mcq": 86,
+"written": 0,
+"mcq_topics": {
+"gk": 11,
+"bangla": 10,
+"english": 10,
+"math": 10,
+"oop": 7,
+"database": 6,
+"c-programming": 5,
+"computer-network-security": 5,
+"software-engineering": 4,
+"web-technology": 4,
+"algorithm": 3,
+"computer-fundamental": 3,
+"computer-networks": 3,
+"microprocessor-and-computer-architecture": 2,
+"data-structure": 1,
+"dld": 1,
+"programming-languages": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined 2 Banks Senior Officer (IT) 2020",
+"org": "Combined 2 Banks",
+"family": "Bank & financial",
+"date": "2020",
+"taker": "",
+"mcq": 30,
+"written": 0,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 6,
+"ms-office": 4,
+"oop": 4,
+"ai-and-ml": 2,
+"c-programming": 2,
+"computer-fundamental": 2,
+"computer-network-security": 2,
+"programming-languages": 2,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"operating-system": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Recruitment Test 2020",
+"org": "Bangladesh Bank Recruitment Test 2020",
+"family": "Bangladesh Bank",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 4,
+"mcq_topics": {},
+"written_topics": {
+"bangla": 2,
+"english": 2
+}
+},
+{
+"name": "Bangladesh Bank Data Entry Operator (IT) 2020",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2020",
+"taker": "",
+"mcq": 10,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 8,
+"c-programming": 1,
+"computer-networks": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 24,
+"written": 0,
+"mcq_topics": {
+"data-structure": 6,
+"computer-networks": 5,
+"microprocessor-and-computer-architecture": 5,
+"database": 3,
+"ai-and-ml": 1,
+"algorithm": 1,
+"c-programming": 1,
+"dld": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer (Dept. of ICT) 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 40,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 10,
+"microprocessor-and-computer-architecture": 7,
+"data-structure": 6,
+"c-programming": 4,
+"database": 3,
+"computer-network-security": 2,
+"dld": 2,
+"oop": 2,
+"ai-and-ml": 1,
+"algorithm": 1,
+"computer-fundamental": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Network Engineer 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 16,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"microprocessor-and-computer-architecture": 2,
+"computer-networks": 2,
+"dld": 2,
+"software-engineering": 2,
+"ai-and-ml": 1,
+"computer-fundamental": 1,
+"database": 1,
+"math": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BPSC Assistant Network Engineer 2019, BPSC Assistant Programmer 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"database": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer (ICT) 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 28,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 12,
+"computer-fundamental": 5,
+"microprocessor-and-computer-architecture": 4,
+"operating-system": 3,
+"oop": 2,
+"dld": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer (CSE) 2020",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"microprocessor-and-computer-architecture": 3,
+"software-engineering": 2,
+"computer-networks": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"database": 1,
+"math": 1,
+"oop": 1,
+"operating-system": 1
+}
+},
+{
+"name": "40th BCS 2020",
+"org": "40th BCS 2020",
+"family": "BPSC / Ministry",
+"date": "2020",
+"taker": "BPSC",
+"mcq": 0,
+"written": 2,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 1,
+"database": 1
+}
+},
+{
+"name": "WZPDCL Assistant Engineer (CSE) 2019",
+"org": "WZPDCL",
+"family": "Power & energy",
+"date": "2019",
+"taker": "KUET",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"database": 2,
+"dld": 2,
+"oop": 2,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"math": 1
+}
+},
+{
+"name": "Uttara Bank Assistant Programmer 2019 habib collection 13",
+"org": "Uttara Bank",
+"family": "Practice set (not a real exam)",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Officer (IT/ICT) 2019",
+"org": "Sonali & Janata Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "AUST",
+"mcq": 40,
+"written": 8,
+"mcq_topics": {
+"c-programming": 7,
+"computer-networks": 7,
+"oop": 6,
+"algorithm": 5,
+"operating-system": 5,
+"programming-languages": 4,
+"data-structure": 2,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+},
+"written_topics": {
+"computer-network-security": 1,
+"c-programming": 1,
+"compiler-and-toc": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Probashi Kallyan Bank Programmer 2019",
+"org": "Probashi Kallyan Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "AUST",
+"mcq": 40,
+"written": 7,
+"mcq_topics": {
+"computer-networks": 11,
+"database": 8,
+"software-engineering": 6,
+"computer-fundamental": 4,
+"c-programming": 2,
+"cloud-computing": 2,
+"programming-languages": 2,
+"computer-network-security": 1,
+"data-structure": 1,
+"dld": 1,
+"oop": 1,
+"web-technology": 1
+},
+"written_topics": {
+"web-technology": 2,
+"computer-network-security": 1,
+"programming-languages": 1,
+"c-programming": 1,
+"cloud-computing": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Probashi Kallyan Bank Assistant Programmer 2019",
+"org": "Probashi Kallyan Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "AUST",
+"mcq": 19,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 5,
+"software-engineering": 4,
+"database": 2,
+"oop": 2,
+"algorithm": 1,
+"computer-fundamental": 1,
+"data-structure": 1,
+"microprocessor-and-computer-architecture": 1,
+"programming-languages": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "NWPGCL Assistant Engineer (CSE) 2019",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2019",
+"taker": "RUET",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 2,
+"computer-networks": 2,
+"c-programming": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "NPCBL Junior Technical Engineer 2019",
+"org": "NPCBL",
+"family": "Power & energy",
+"date": "2019",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 2,
+"c-programming": 2,
+"dld": 2,
+"computer-networks": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "Islami Bank Bangladesh Limited Officer (Software Engineer) 2019",
+"org": "Islami Bank Bangladesh Limited",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"oop": 1
+}
+},
+{
+"name": "Dutch Bangla Bank Assistant Network/Hardware Engineer 2019",
+"org": "Dutch Bangla Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 4,
+"c-programming": 2,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "DESCO Sub-Assistant Engineer (CSE) 2019",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2019",
+"taker": "BUET",
+"mcq": 0,
+"written": 10,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+}
+},
+{
+"name": "DESCO Assistant Engineer (CSE) 2019",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2019",
+"taker": "BUET",
+"mcq": 1,
+"written": 10,
+"mcq_topics": {
+"oop": 1
+},
+"written_topics": {
+"algorithm": 1,
+"c-programming": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"database": 1,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT/ICT) 2019",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "DU",
+"mcq": 4,
+"written": 8,
+"mcq_topics": {
+"oop": 3,
+"database": 1
+},
+"written_topics": {
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"english": 1,
+"oop": 1
+}
+},
+{
+"name": "Combined Bank Officer (IT/ICT) 2019",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "",
+"mcq": 40,
+"written": 0,
+"mcq_topics": {
+"c-programming": 7,
+"computer-networks": 7,
+"oop": 6,
+"algorithm": 5,
+"operating-system": 5,
+"programming-languages": 4,
+"data-structure": 2,
+"computer-network-security": 1,
+"database": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Programmer 2019",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "",
+"mcq": 3,
+"written": 0,
+"mcq_topics": {
+"oop": 2,
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Maintenance Engineer 2019",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "",
+"mcq": 4,
+"written": 0,
+"mcq_topics": {
+"database": 3,
+"dld": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined 5 Banks Assistant Maintenance Engineer 2019",
+"org": "Combined 5 Banks",
+"family": "Bank & financial",
+"date": "2019",
+"taker": "AUST",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 3,
+"database": 2,
+"software-engineering": 2,
+"programming-languages": 1,
+"c-programming": 1
+}
+},
+{
+"name": "Bangladesh Television Assistant Programmer 2019",
+"org": "Bangladesh Television",
+"family": "Other govt / autonomous",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"database": 2,
+"programming-languages": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Competition Commission Programmer 2019 habib collection 13, 19",
+"org": "Bangladesh Competition Commission",
+"family": "Practice set (not a real exam)",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Bangladesh Competition Commission Programmer 2019",
+"org": "Bangladesh Competition Commission",
+"family": "Other govt / autonomous",
+"date": "2019",
+"taker": "DU",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 4,
+"operating-system": 2,
+"compiler-and-toc": 1,
+"database": 1,
+"oop": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Programmer 2019",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2019",
+"taker": "DU",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"math": 1,
+"oop": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 2019",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2019",
+"taker": "BUET",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"dld": 1,
+"electrical-and-electronics": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "BTRC Sub-Assistant Director (Technical) 2019",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2019",
+"taker": "IBA",
+"mcq": 38,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 11,
+"computer-fundamental": 9,
+"gk": 6,
+"dld": 4,
+"electrical-and-electronics": 3,
+"ms-office": 2,
+"database": 1,
+"math": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "BTRC Assistant Director (Technical) 2019",
+"org": "BTRC",
+"family": "Telecom & ICT",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 3,
+"computer-network-security": 2,
+"dld": 1
+}
+},
+{
+"name": "BREB Assistant Junior Engineer 2019",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2019",
+"taker": "",
+"mcq": 3,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BREB Assistant Junior Engineer (IT) 2019",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2019",
+"taker": "BREB",
+"mcq": 20,
+"written": 5,
+"mcq_topics": {
+"computer-fundamental": 4,
+"computer-networks": 3,
+"dld": 3,
+"microprocessor-and-computer-architecture": 3,
+"electrical-and-electronics": 2,
+"algorithm": 1,
+"c-programming": 1,
+"database": 1,
+"oop": 1,
+"operating-system": 1
+},
+"written_topics": {
+"computer-networks": 2,
+"software-engineering": 2,
+"computer-network-security": 1
+}
+},
+{
+"name": "BREB Assistant Hardware & Network Engineer 2019",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2019",
+"taker": "BREB",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 2,
+"microprocessor-and-computer-architecture": 2,
+"computer-network-security": 1,
+"c-programming": 1,
+"computer-fundamental": 1
+}
+},
+{
+"name": "BREB 2019",
+"org": "BREB 2019",
+"family": "Power & energy",
+"date": "2019",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"database": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer 2019",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2019",
+"taker": "",
+"mcq": 7,
+"written": 0,
+"mcq_topics": {
+"c-programming": 5,
+"oop": 2
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Programmer (ICT) 2019",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 21,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 9,
+"oop": 3,
+"c-programming": 2,
+"database": 2,
+"web-technology": 2,
+"computer-fundamental": 1,
+"data-structure": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BPSC Assistant Programmer (CSE) 2019",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 25,
+"mcq_topics": {},
+"written_topics": {
+"dld": 4,
+"operating-system": 4,
+"c-programming": 3,
+"computer-fundamental": 3,
+"database": 3,
+"algorithm": 2,
+"computer-network-security": 2,
+"computer-networks": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "BPSC Assistant Network Engineer 2019",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2019",
+"taker": "",
+"mcq": 41,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 16,
+"data-structure": 5,
+"c-programming": 4,
+"microprocessor-and-computer-architecture": 4,
+"dld": 3,
+"database": 2,
+"ai-and-ml": 1,
+"algorithm": 1,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "BPSC Assistant Maintenance Engineer 2019",
+"org": "BPSC",
+"family": "BPSC / Ministry",
+"date": "2019",
+"taker": "",
+"mcq": 40,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 11,
+"electrical-and-electronics": 9,
+"computer-fundamental": 5,
+"operating-system": 5,
+"c-programming": 2,
+"cloud-computing": 2,
+"dld": 2,
+"oop": 2,
+"computer-network-security": 1,
+"database": 1
+},
+"written_topics": {}
+},
+{
+"name": "BINA Assistant Programmer 2019",
+"org": "BINA",
+"family": "Other govt / autonomous",
+"date": "2019",
+"taker": "IBA",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "BCC-4TDC Assistant Programmer 2019",
+"org": "BCC-4TDC",
+"family": "Telecom & ICT",
+"date": "2019",
+"taker": "BCC",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"computer-networks": 1,
+"operating-system": 1
+}
+},
+{
+"name": "16th NTRCA Lecturer (ICT) (ICT) 2019",
+"org": "16th NTRCA",
+"family": "Other govt / autonomous",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 38,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 8,
+"database": 6,
+"c-programming": 4,
+"operating-system": 4,
+"software-engineering": 4,
+"computer-networks": 3,
+"web-technology": 3,
+"computer-network-security": 2,
+"oop": 2,
+"cloud-computing": 1,
+"dld": 1
+}
+},
+{
+"name": "16th NTRCA Lecturer (ICT) (CSE) 2019",
+"org": "16th NTRCA",
+"family": "Other govt / autonomous",
+"date": "2019",
+"taker": "",
+"mcq": 0,
+"written": 33,
+"mcq_topics": {},
+"written_topics": {
+"dld": 10,
+"c-programming": 3,
+"database": 3,
+"microprocessor-and-computer-architecture": 3,
+"algorithm": 2,
+"compiler-and-toc": 2,
+"computer-networks": 2,
+"oop": 2,
+"operating-system": 2,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"math": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Senior Officer (IT/ICT) 2018",
+"org": "Sonali & Janata Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"database": 1
+}
+},
+{
+"name": "Sonali & Janata Bank Ltd. Senior Officer (IT/ICT) 2018",
+"org": "Sonali & Janata Bank Ltd.",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 3,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1,
+"computer-networks": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali & Janata Bank Assistant Programmer 2018",
+"org": "Sonali & Janata Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 16,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 4,
+"dld": 2,
+"microprocessor-and-computer-architecture": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"database": 1,
+"ms-office": 1,
+"oop": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Pubali Bank Ltd. Senior Officer (SD) 2018",
+"org": "Pubali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"oop": 4,
+"database": 3,
+"math": 2,
+"data-structure": 1,
+"programming-languages": 1,
+"software-engineering": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Probashi Kallyan Bank Assistant Programmer 2018",
+"org": "Probashi Kallyan Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 36,
+"written": 0,
+"mcq_topics": {
+"oop": 9,
+"c-programming": 7,
+"computer-networks": 4,
+"data-structure": 4,
+"database": 4,
+"algorithm": 3,
+"cloud-computing": 1,
+"dld": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1,
+"software-engineering": 1
+},
+"written_topics": {}
+},
+{
+"name": "Palli Sanchay Bank Programmer 2018",
+"org": "Palli Sanchay Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"oop": 2,
+"software-engineering": 1,
+"database": 1
+}
+},
+{
+"name": "Palli Sanchay Bank Assistant Programmer 2018",
+"org": "Palli Sanchay Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"data-structure": 1,
+"oop": 1
+}
+},
+{
+"name": "Palli Sanchay Bank Assistant Database Administrator 2018",
+"org": "Palli Sanchay Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1,
+"compiler-and-toc": 1,
+"data-structure": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "NWPGCL Assistant Engineer (CSE) 2018",
+"org": "NWPGCL",
+"family": "Power & energy",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 1,
+"database": 1,
+"operating-system": 1
+}
+},
+{
+"name": "NESCO Manager (Software) 2018",
+"org": "NESCO",
+"family": "Power & energy",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"software-engineering": 5,
+"computer-network-security": 2,
+"c-programming": 1
+}
+},
+{
+"name": "NESCO Assistant Manager (MIS & ICT) 2018",
+"org": "NESCO",
+"family": "Power & energy",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"algorithm": 1,
+"computer-fundamental": 1,
+"computer-networks": 1,
+"database": 1,
+"ms-office": 1
+}
+},
+{
+"name": "Jiban Bima Corporation Assistant Programmer 2018",
+"org": "Jiban Bima Corporation",
+"family": "Other govt / autonomous",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 3,
+"database": 2,
+"computer-networks": 1
+}
+},
+{
+"name": "ICB Assistant Programmer 2017, HBFC & KB Assistant Programmer 2018",
+"org": "ICB",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"data-structure": 1
+},
+"written_topics": {}
+},
+{
+"name": "Dutch-Bangla Bank Limited 2018 habib collection 16",
+"org": "Dutch-Bangla Bank Limited 2018 habib collection 16",
+"family": "Practice set (not a real exam)",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Dutch-Bangla Bank Limited 2018 habib collection 15",
+"org": "Dutch-Bangla Bank Limited 2018 habib collection 15",
+"family": "Practice set (not a real exam)",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Dutch Bangla Bank Ltd. Probationary Officer (Software) 2018",
+"org": "Dutch Bangla Bank Ltd. Probationary",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 3,
+"mcq_topics": {},
+"written_topics": {
+"database": 2,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Combined Bank Senior Officer (IT/ICT) 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 42,
+"written": 0,
+"mcq_topics": {
+"oop": 15,
+"database": 4,
+"dld": 4,
+"math": 4,
+"computer-fundamental": 3,
+"computer-networks": 3,
+"computer-network-security": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"operating-system": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Senior Officer (IT) 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "DU",
+"mcq": 36,
+"written": 0,
+"mcq_topics": {
+"oop": 11,
+"computer-fundamental": 4,
+"database": 4,
+"dld": 4,
+"computer-networks": 3,
+"math": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"operating-system": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Maintenance Engineer 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 33,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 8,
+"data-structure": 4,
+"database": 4,
+"oop": 3,
+"algorithm": 2,
+"c-programming": 2,
+"computer-fundamental": 2,
+"dld": 2,
+"web-technology": 2,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Programmer 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 13,
+"written": 0,
+"mcq_topics": {
+"c-programming": 4,
+"database": 3,
+"oop": 3,
+"computer-network-security": 1,
+"data-structure": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank Assistant Maintenance Engineer 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 36,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 8,
+"data-structure": 4,
+"database": 4,
+"c-programming": 3,
+"computer-fundamental": 3,
+"dld": 3,
+"oop": 3,
+"algorithm": 2,
+"web-technology": 2,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"microprocessor-and-computer-architecture": 1,
+"operating-system": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank (IT/ICT) 2018",
+"org": "Combined Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"database": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "Combined Bank (HBFC and BKB) Assistant Programmer 2018",
+"org": "Combined Bank (HBFC and BKB)",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 13,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 4,
+"database": 3,
+"software-engineering": 2,
+"computer-network-security": 1,
+"dld": 1,
+"english": 1,
+"programming-languages": 1
+}
+},
+{
+"name": "Combined 3 Banks Assistant Programmer 2018",
+"org": "Combined 3 Banks",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"oop": 2,
+"c-programming": 1,
+"cloud-computing": 1,
+"computer-network-security": 1,
+"database": 1,
+"dld": 1
+}
+},
+{
+"name": "Combined 3 Bank Assistant Programmer 2018",
+"org": "Combined 3 Bank",
+"family": "Bank & financial",
+"date": "2018",
+"taker": "",
+"mcq": 44,
+"written": 0,
+"mcq_topics": {
+"math": 10,
+"database": 6,
+"algorithm": 5,
+"c-programming": 5,
+"data-structure": 5,
+"operating-system": 5,
+"oop": 3,
+"dld": 2,
+"computer-network-security": 1,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Water Development Board Assistant Programmer 2018",
+"org": "Bangladesh Water Development Board",
+"family": "Other govt / autonomous",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"oop": 5,
+"computer-networks": 3,
+"dld": 3,
+"c-programming": 2,
+"computer-network-security": 1
+}
+},
+{
+"name": "BPDB Assistant Engineer (CSE) 2018",
+"org": "BPDB",
+"family": "Power & energy",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 5,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 1,
+"computer-networks": 1,
+"oop": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "38th BCS 2018",
+"org": "38th BCS 2018",
+"family": "BPSC / Ministry",
+"date": "2018",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"computer-networks": 1
+}
+},
+{
+"name": "BTCL Assistant Engineer (CSE) 10.01.2017",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2017-01-10",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"database": 6,
+"computer-networks": 4,
+"c-programming": 3,
+"microprocessor-and-computer-architecture": 2,
+"computer-network-security": 1,
+"dld": 1
+}
+},
+{
+"name": "Multiple Ministry Assistant Programmer 2017",
+"org": "Multiple Ministry",
+"family": "BPSC / Ministry",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 17,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 5,
+"computer-networks": 5,
+"microprocessor-and-computer-architecture": 4,
+"computer-fundamental": 2,
+"database": 1
+}
+},
+{
+"name": "Investment Corporation Bangladesh Assistant Programmer 2017",
+"org": "Investment Corporation Bangladesh",
+"family": "Bank & financial",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 2,
+"programming-languages": 1,
+"software-engineering": 1,
+"c-programming": 1,
+"database": 1
+}
+},
+{
+"name": "ICT Ministry Assistant Programmer 2017",
+"org": "",
+"family": "BPSC / Ministry",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 14,
+"mcq_topics": {},
+"written_topics": {
+"ai-and-ml": 2,
+"computer-networks": 2,
+"database": 2,
+"microprocessor-and-computer-architecture": 2,
+"algorithm": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"dld": 1,
+"operating-system": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "ICB Assistant Programmer 2017",
+"org": "ICB",
+"family": "Bank & financial",
+"date": "2017",
+"taker": "",
+"mcq": 45,
+"written": 0,
+"mcq_topics": {
+"c-programming": 10,
+"oop": 10,
+"data-structure": 8,
+"computer-networks": 4,
+"database": 4,
+"algorithm": 2,
+"dld": 2,
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"math": 1,
+"software-engineering": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Development Bank Senior Officer (IT) 2017",
+"org": "Bangladesh Development Bank",
+"family": "Bank & financial",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 4,
+"computer-network-security": 1,
+"c-programming": 1,
+"data-structure": 1,
+"database": 1,
+"oop": 1,
+"programming-languages": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 2017",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 7,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 2,
+"computer-networks": 2,
+"microprocessor-and-computer-architecture": 2,
+"electrical-and-electronics": 1
+}
+},
+{
+"name": "BTCL Assistant Manager (Technical) 2017",
+"org": "BTCL",
+"family": "Telecom & ICT",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 9,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 2,
+"computer-networks": 2,
+"database": 2,
+"dld": 1,
+"microprocessor-and-computer-architecture": 1,
+"computer-network-security": 1
+}
+},
+{
+"name": "BCC Assistant Programmer 2017",
+"org": "BCC",
+"family": "Telecom & ICT",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 5,
+"database": 1
+}
+},
+{
+"name": "Agrani Bank Ltd. Senior Officer (IT) 2017",
+"org": "Agrani Bank Ltd.",
+"family": "Bank & financial",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"cloud-computing": 1,
+"computer-fundamental": 1,
+"database": 1,
+"oop": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Agrani Bank Ltd. Officer (ICT) 2017",
+"org": "Agrani Bank Ltd.",
+"family": "Bank & financial",
+"date": "2017",
+"taker": "",
+"mcq": 0,
+"written": 8,
+"mcq_topics": {},
+"written_topics": {
+"web-technology": 2,
+"database": 2,
+"c-programming": 1,
+"computer-networks": 1,
+"programming-languages": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Sonali Bank Ltd. Assistant Programmer 2016",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2016",
+"taker": "",
+"mcq": 4,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 2,
+"data-structure": 1,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Ltd. Assistant Engineer 2016",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2016",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 2
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Limited Assistant Programmer 2016",
+"org": "Sonali Bank Limited",
+"family": "Bank & financial",
+"date": "2016",
+"taker": "",
+"mcq": 10,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 4,
+"oop": 2,
+"c-programming": 1,
+"computer-fundamental": 1,
+"computer-network-security": 1,
+"dld": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Limited Assistant Engineer (IT) 2016",
+"org": "Sonali Bank Limited",
+"family": "Bank & financial",
+"date": "2016",
+"taker": "",
+"mcq": 50,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 18,
+"operating-system": 5,
+"computer-fundamental": 4,
+"database": 4,
+"data-structure": 3,
+"software-engineering": 3,
+"cloud-computing": 2,
+"computer-network-security": 2,
+"microprocessor-and-computer-architecture": 2,
+"oop": 2,
+"web-technology": 2,
+"algorithm": 1,
+"dld": 1,
+"programming-languages": 1
+},
+"written_topics": {}
+},
+{
+"name": "JU CSE Admission 2016",
+"org": "JU CSE Admission 2016",
+"family": "Other govt / autonomous",
+"date": "2016",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "DESCO Assistant Engineer (CSE) 2016",
+"org": "DESCO",
+"family": "Power & energy",
+"date": "2016",
+"taker": "",
+"mcq": 8,
+"written": 11,
+"mcq_topics": {
+"algorithm": 3,
+"computer-fundamental": 2,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1,
+"web-technology": 1
+},
+"written_topics": {
+"database": 5,
+"c-programming": 3,
+"dld": 1,
+"oop": 1,
+"software-engineering": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Programmer 2016",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2016",
+"taker": "",
+"mcq": 24,
+"written": 9,
+"mcq_topics": {
+"web-technology": 8,
+"c-programming": 4,
+"computer-networks": 4,
+"data-structure": 4,
+"database": 2,
+"algorithm": 1,
+"gk": 1
+},
+"written_topics": {
+"database": 2,
+"algorithm": 1,
+"c-programming": 1,
+"data-structure": 1,
+"math": 1,
+"oop": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 2016",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2016",
+"taker": "",
+"mcq": 0,
+"written": 6,
+"mcq_topics": {},
+"written_topics": {
+"computer-fundamental": 5,
+"computer-networks": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Director (IT) 2016",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2016",
+"taker": "",
+"mcq": 25,
+"written": 0,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 13,
+"computer-fundamental": 9,
+"computer-networks": 1,
+"dld": 1,
+"electrical-and-electronics": 1
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank (IT) 2016",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2016",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "BREB Assistant General Manager (IT) 2016",
+"org": "BREB",
+"family": "Power & energy",
+"date": "2016",
+"taker": "",
+"mcq": 34,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 8,
+"c-programming": 7,
+"web-technology": 4,
+"dld": 3,
+"programming-languages": 3,
+"computer-networks": 2,
+"database": 2,
+"microprocessor-and-computer-architecture": 2,
+"ms-office": 2,
+"oop": 1
+},
+"written_topics": {}
+},
+{
+"name": "BREB 2016",
+"org": "BREB 2016",
+"family": "Power & energy",
+"date": "2016",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1,
+"database": 1
+},
+"written_topics": {}
+},
+{
+"name": "Senior Officer (IT) 17.10.2015",
+"org": "",
+"family": "Employer not named",
+"date": "2015-10-17",
+"taker": "",
+"mcq": 2,
+"written": 17,
+"mcq_topics": {
+"ai-and-ml": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {
+"ai-and-ml": 5,
+"computer-fundamental": 2,
+"computer-networks": 2,
+"database": 2,
+"algorithm": 1,
+"c-programming": 1,
+"computer-network-security": 1,
+"data-structure": 1,
+"operating-system": 1,
+"web-technology": 1
+}
+},
+{
+"name": "Janata Bank Ltd. AEO (IT) 2015",
+"org": "Janata Bank Ltd. AEO",
+"family": "Bank & financial",
+"date": "2015",
+"taker": "",
+"mcq": 28,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 4,
+"dld": 4,
+"computer-fundamental": 3,
+"operating-system": 3,
+"cloud-computing": 2,
+"data-structure": 2,
+"database": 2,
+"oop": 2,
+"web-technology": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Janata Bank Limited Assistant Engineer (IT) 2015",
+"org": "Janata Bank Limited",
+"family": "Bank & financial",
+"date": "2015",
+"taker": "",
+"mcq": 28,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 4,
+"dld": 4,
+"computer-fundamental": 3,
+"operating-system": 3,
+"cloud-computing": 2,
+"data-structure": 2,
+"database": 2,
+"oop": 2,
+"web-technology": 2,
+"algorithm": 1,
+"computer-network-security": 1,
+"math": 1,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Ltd. Senior Officer (IT/ICT) 2013",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2013",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"computer-network-security": 1
+},
+"written_topics": {}
+},
+{
+"name": "Sonali Bank Ltd. Senior Officer (IT) 2013",
+"org": "Sonali Bank Ltd.",
+"family": "Bank & financial",
+"date": "2013",
+"taker": "",
+"mcq": 20,
+"written": 0,
+"mcq_topics": {
+"computer-fundamental": 9,
+"computer-networks": 4,
+"microprocessor-and-computer-architecture": 3,
+"c-programming": 1,
+"computer-network-security": 1,
+"dld": 1,
+"web-technology": 1
+},
+"written_topics": {}
+},
+{
+"name": "Ministry of Finance Programmer 2013",
+"org": "Ministry of Finance",
+"family": "Bank & financial",
+"date": "2013",
+"taker": "",
+"mcq": 0,
+"written": 11,
+"mcq_topics": {},
+"written_topics": {
+"computer-network-security": 3,
+"computer-fundamental": 2,
+"database": 2,
+"dld": 2,
+"computer-networks": 1,
+"microprocessor-and-computer-architecture": 1
+}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 2013",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2013",
+"taker": "",
+"mcq": 13,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 4,
+"electrical-and-electronics": 4,
+"algorithm": 2,
+"computer-fundamental": 2,
+"microprocessor-and-computer-architecture": 1
+},
+"written_topics": {}
+},
+{
+"name": "Pubali Bank Limited Officer (IT) 2012",
+"org": "Pubali Bank Limited",
+"family": "Bank & financial",
+"date": "2012",
+"taker": "",
+"mcq": 53,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 39,
+"computer-network-security": 7,
+"web-technology": 4,
+"computer-fundamental": 3
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Assistant Programmer 2011",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2011",
+"taker": "",
+"mcq": 39,
+"written": 0,
+"mcq_topics": {
+"database": 9,
+"web-technology": 8,
+"c-programming": 7,
+"ms-office": 7,
+"programming-languages": 5,
+"oop": 3
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Assistant Maintenance Engineer 2011",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2011",
+"taker": "",
+"mcq": 27,
+"written": 8,
+"mcq_topics": {
+"computer-fundamental": 13,
+"computer-networks": 6,
+"operating-system": 4,
+"microprocessor-and-computer-architecture": 2,
+"computer-network-security": 1,
+"dld": 1
+},
+"written_topics": {
+"microprocessor-and-computer-architecture": 3,
+"computer-networks": 2,
+"computer-fundamental": 1,
+"dld": 1,
+"operating-system": 1
+}
+},
+{
+"name": "SBI 2008",
+"org": "SBI 2008",
+"family": "Other govt / autonomous",
+"date": "2008",
+"taker": "",
+"mcq": 2,
+"written": 0,
+"mcq_topics": {
+"database": 2
+},
+"written_topics": {}
+},
+{
+"name": "Bangladesh Bank Assistant Programmer 2007",
+"org": "Bangladesh Bank",
+"family": "Bangladesh Bank",
+"date": "2007",
+"taker": "",
+"mcq": 1,
+"written": 0,
+"mcq_topics": {
+"c-programming": 1
+},
+"written_topics": {}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 60",
+"org": "Huo Academy Coding Practice Set habib collection 60",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 56",
+"org": "Huo Academy Coding Practice Set habib collection 56",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 54",
+"org": "Huo Academy Coding Practice Set habib collection 54",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 52",
+"org": "Huo Academy Coding Practice Set habib collection 52",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 49",
+"org": "Huo Academy Coding Practice Set habib collection 49",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 48",
+"org": "Huo Academy Coding Practice Set habib collection 48",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 31",
+"org": "Huo Academy Coding Practice Set habib collection 31",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 30",
+"org": "Huo Academy Coding Practice Set habib collection 30",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 29",
+"org": "Huo Academy Coding Practice Set habib collection 29",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 28",
+"org": "Huo Academy Coding Practice Set habib collection 28",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "Huo Academy Coding Practice Set habib collection 25",
+"org": "Huo Academy Coding Practice Set habib collection 25",
+"family": "Practice set (not a real exam)",
+"date": "",
+"taker": "",
+"mcq": 0,
+"written": 1,
+"mcq_topics": {},
+"written_topics": {
+"c-programming": 1
+}
+},
+{
+"name": "49th Special BCS (Computer Science)",
+"org": "49th Special BCS",
+"family": "BPSC / Ministry",
+"date": "",
+"taker": "",
+"mcq": 99,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 13,
+"data-structure": 11,
+"microprocessor-and-computer-architecture": 11,
+"operating-system": 11,
+"database": 9,
+"c-programming": 7,
+"math": 7,
+"algorithm": 6,
+"dld": 6,
+"ai-and-ml": 5,
+"compiler-and-toc": 5,
+"software-engineering": 4,
+"oop": 2,
+"computer-fundamental": 1,
+"computer-network-security": 1
+},
+"written_topics": {}
+},
+{
+"name": "49th Special BCS",
+"org": "49th Special BCS",
+"family": "BPSC / Ministry",
+"date": "",
+"taker": "",
+"mcq": 34,
+"written": 0,
+"mcq_topics": {
+"operating-system": 7,
+"database": 5,
+"c-programming": 4,
+"microprocessor-and-computer-architecture": 4,
+"dld": 3,
+"software-engineering": 3,
+"ai-and-ml": 2,
+"oop": 2,
+"compiler-and-toc": 1,
+"computer-network-security": 1,
+"computer-networks": 1,
+"math": 1
+},
+"written_topics": {}
+},
+{
+"name": "49th BCS",
+"org": "49th BCS",
+"family": "BPSC / Ministry",
+"date": "",
+"taker": "",
+"mcq": 9,
+"written": 0,
+"mcq_topics": {
+"computer-networks": 9
+},
+"written_topics": {}
+}
+]
