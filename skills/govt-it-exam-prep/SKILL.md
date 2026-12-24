@@ -13,8 +13,8 @@ it, and say where it was asked.
 
 | Path | What it holds |
 |---|---|
-| `data/mcq.jsonl` | one MCQ per line: `id`, `topic`, `sub` (subtopic), `src` (`previous` = asked in a real exam, `practice` = book/coaching practice set), `q`, `o` (options), `a` (index of the right option, 0 = a), `at` (answer text), `ex` (exams: `n` name, `et` setter), `ref` (book reference: CMPCT, NPU PreliAna, BTBX + page/number), `file` (GitHub page with the full explanation), `conflict` (true when the bank holds two different answers), `issues` (data warnings, see below) |
-| `data/written.jsonl` | one written question per line: `id`, `topic`, `sub`, `q`, `ex`, `ref`, `asked` (how many exams), `file` (GitHub page with the model answer) |
+| `data/mcq.json` | JSON array, one MCQ per line: `id`, `topic`, `sub` (subtopic), `src` (`previous` = asked in a real exam, `practice` = book/coaching practice set), `q`, `o` (options), `a` (index of the right option, 0 = a), `at` (answer text), `ex` (exams: `n` name, `et` setter), `ref` (book reference: CMPCT, NPU PreliAna, BTBX + page/number), `file` (GitHub page with the full explanation), `conflict` (true when the bank holds two different answers), `issues` (data warnings, see below) |
+| `data/written.json` | JSON array, one written question per line: `id`, `topic`, `sub`, `q`, `ex`, `ref`, `asked` (how many exams), `file` (GitHub page with the model answer) |
 | `data/exams.json` | every exam paper: `name`, `org`, `family` (Bangladesh Bank, Bank & financial, BPSC / Ministry, Power & energy, Telecom & ICT …; book practice sets are `Practice set (not a real exam)`), `date`, `taker` (setter, empty when unknown), `mcq` / `written` counts, `mcq_topics` / `written_topics` |
 | `references/exam-patterns.md` | measured patterns: topic weight, by employer family, by setter, by year, most-asked subtopics, most-repeated questions. Read it for any pattern or importance question. |
 | `references/syllabus.md` | every topic → subtopic with counts. Topic keys for the scripts are in brackets. |
@@ -102,7 +102,8 @@ matching notes in `references/viva/`.
 - Prefer measured numbers over impressions, and say what the numbers come from ("in 20 Bangladesh Bank papers, …").
 - The bank covers papers up to December 2026. For anything newer (a paper held after that, current affairs), say the
   bank does not have it and, if you can, search the web.
-- If the scripts cannot run, the data files are plain JSON lines; read or grep them directly.
+- If the scripts cannot run here, the data files are JSON arrays with one record per line; grep them or load
+  them with any JSON reader. They are large (mcq.json is 4 MB), so search them instead of reading them whole.
 
 ## Damaged records
 

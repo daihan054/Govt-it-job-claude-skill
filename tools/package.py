@@ -4,7 +4,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKILL = ROOT / "plugins" / "govt-it-exam-prep" / "skills" / "govt-it-exam-prep"
+SKILL = ROOT / "skills" / "govt-it-exam-prep"
 OUT = ROOT / "dist" / "govt-it-exam-prep.zip"
 
 OUT.parent.mkdir(exist_ok=True)

@@ -9,11 +9,19 @@
   "plugins": [
     {
       "name": "govt-it-exam-prep",
-      "source": "./plugins/govt-it-exam-prep",
+      "source": "./",
       "description": "Question patterns, suggestions, previous-year questions, practice exams and new exam-style questions for Bangladesh govt/bank IT jobs, from 7,500 MCQs and 3,500 written questions of 420+ real papers.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "education",
-      "keywords": ["bangladesh", "govt-job", "bank-job", "it-exam", "mcq", "assistant-programmer", "exam-prep"]
+      "keywords": [
+        "bangladesh",
+        "govt-job",
+        "bank-job",
+        "it-exam",
+        "mcq",
+        "assistant-programmer",
+        "exam-prep"
+      ]
     }
   ]
 }

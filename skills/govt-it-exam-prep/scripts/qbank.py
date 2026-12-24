@@ -9,8 +9,7 @@ GENERAL = {"gk", "bangla", "english", "math"}
 
 def load(kind):
     """kind: 'mcq' or 'written' -> list of dicts (see SKILL.md for the fields)."""
-    with open(DATA / f"{kind}.jsonl", encoding="utf-8") as fh:
-        return [json.loads(line) for line in fh if line.strip()]
+    return json.loads((DATA / f"{kind}.json").read_text(encoding="utf-8"))
 
 
 def exams():

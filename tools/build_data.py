@@ -5,8 +5,8 @@
 
 Reads the bank with the repo's own parser (live-it-mcq-website/bank.py), so questions, options,
 answers, subtopics and exam tags are exactly what the repo holds. Writes:
-  govt-it-exam-prep/data/mcq.jsonl          one MCQ per line
-  govt-it-exam-prep/data/written.jsonl      one written question per line
+  govt-it-exam-prep/data/mcq.json           JSON array, one MCQ per line
+  govt-it-exam-prep/data/written.json       JSON array, one written question per line
   govt-it-exam-prep/data/exams.json         every exam: organisation, family, date, exam taker, topic mix
   govt-it-exam-prep/references/syllabus.md  topic -> subtopic tree with counts
   govt-it-exam-prep/references/exam-patterns.md   generated pattern statistics
@@ -17,7 +17,7 @@ from pathlib import Path
 from urllib.parse import quote, urljoin
 
 HERE = Path(__file__).resolve().parent.parent
-SKILL = HERE / "plugins" / "govt-it-exam-prep" / "skills" / "govt-it-exam-prep"
+SKILL = HERE / "skills" / "govt-it-exam-prep"
 REPO_URL = "https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/"
 
 GENERAL = {"gk", "bangla", "english", "math"}
@@ -152,6 +152,11 @@ def clean_mcq(q, options):
     return text, opts, issues
 
 
+def write_records(path, recs):
+    """A JSON array with one record per line: valid JSON for every tool, and still easy to grep."""
+    path.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in recs) + "\n]\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True, help="path of the Govt-it-question-bank repo")
@@ -177,8 +182,9 @@ def main():
         e[kind + "_topics"][topic] += 1
 
     src_file = {"previous": "1. All-previous-year-answer/mcq-answers/{}.md", "practice": "3. Practice-answer-only/mcq-answer/{}.md"}
-    with open(data / "mcq.jsonl", "w", encoding="utf-8") as fh:
-        for q in mcq:
+    mrecs = []
+    for q in mcq:
+        if True:
             ps = parts(q["tag"])
             ex = uniq(ps)
             for e in ex:
@@ -195,9 +201,11 @@ def main():
                 rec["conflict"] = True
             if issues:
                 rec["issues"] = issues
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    with open(data / "written.jsonl", "w", encoding="utf-8") as fh:
-        for q in written:
+            mrecs.append(rec)
+    write_records(data / "mcq.json", mrecs)
+    wrecs = []
+    for q in written:
+        if True:
             ps = parts(q["tag"])
             ex = uniq(ps)
             for e in ex:
@@ -206,7 +214,10 @@ def main():
                    "ex": ex, "ref": list(dict.fromkeys(r for _, _, r in ps if r)),
                    "asked": q.get("asked", 0),
                    "file": REPO_URL + quote(f"1. All-previous-year-answer/written-answers/{q['topic']}.md")}
-            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            wrecs.append(rec)
+    write_records(data / "written.json", wrecs)
+    for old in ("mcq.jsonl", "written.jsonl"):
+        (data / old).unlink(missing_ok=True)
     elist = sorted(exams.values(), key=lambda e: (e["date"], e["name"]), reverse=True)
     for e in elist:
         for k in ("mcq_topics", "written_topics"):
