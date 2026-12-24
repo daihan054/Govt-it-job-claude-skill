@@ -63,9 +63,9 @@ these steps instead. They take about a minute.
 
   Skills need **Settings → Capabilities → Code execution and file creation** to be on.
 - **Gemini app (gemini.google.com):**
-  1. Download [the zip](https://github.com/daihan054/Govt-it-job-claude-skill/raw/main/dist/govt-it-exam-prep.zip).
-  2. Open **Customize → Skills → Create → Upload** and choose the zip. If the zip is refused, unzip it and upload the
-     `govt-it-exam-prep` folder instead.
+  1. Download [the Gemini zip](https://github.com/daihan054/Govt-it-job-claude-skill/raw/main/dist/govt-it-exam-prep-gemini.zip). It has `SKILL.md` at its first level, which Gemini requires. The claude.ai zip
+     does not work in Gemini.
+  2. Open **Customize → Skills → Create → Upload** and choose that zip as it is.
 
 After that, the skill is available in every new chat. The app uses it on its own when a question fits it.
 

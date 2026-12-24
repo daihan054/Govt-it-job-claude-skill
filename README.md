@@ -32,7 +32,7 @@ in Claude Code, claude.ai, the Gemini app, Google Antigravity and other agents.
 | Google Antigravity | Give it the repo link and ask it to install the skill | the agent |
 | Other coding agents (Codex, Gemini CLI, Cursor …) | Give it the repo link and ask it to install the skill | the agent |
 | claude.ai | Add this repo as a plugin marketplace once, or upload the zip | you, once |
-| Gemini app (gemini.google.com) | Upload the zip once | you, once |
+| Gemini app (gemini.google.com) | Upload the Gemini zip once | you, once |
 
 After you install it once, every new chat or session can use the skill. The AI uses it on its own when your question is
 about these exams. You don't need to paste the link again.
@@ -97,11 +97,10 @@ to allow them first. Help pages:
 The Gemini app takes skills in the same `SKILL.md` format, but only as an upload. Pasting the link in a chat is not
 enough, because a skill's data files can be added only by uploading them.
 
-1. Download
-   [govt-it-exam-prep.zip](https://github.com/daihan054/Govt-it-job-claude-skill/raw/main/dist/govt-it-exam-prep.zip).
+1. Download [govt-it-exam-prep-gemini.zip](https://github.com/daihan054/Govt-it-job-claude-skill/raw/main/dist/govt-it-exam-prep-gemini.zip). Use this Gemini zip, not the claude.ai one:
+   Gemini needs `SKILL.md` at the first level of the zip, while claude.ai needs it inside a folder.
 2. In Gemini, open **Customize → Skills**. If you don't see Customize, look under **More**.
-3. Click **Create → Upload** and choose the zip. If Gemini refuses the zip, unzip it and upload the
-   `govt-it-exam-prep` folder instead.
+3. Click **Create → Upload** and choose the zip. Do not unzip it first.
 4. Keep the skill switched on. Gemini then uses it on its own, or you can call it by typing `/` or `@` in a chat.
 
 Uploading works in the Gemini web app and the Mac app. Help pages:
@@ -141,7 +140,8 @@ skills/govt-it-exam-prep/                   the skill itself (Agent Skills forma
 AGENTS.md                                   install steps written for AI agents
 install.py                                  copies the skill into an agent's skills folder
 .claude-plugin/marketplace.json, plugin.json  the Claude Code / claude.ai plugin (this repo is the plugin)
-dist/govt-it-exam-prep.zip                  the skill zipped for claude.ai and Gemini upload
+dist/govt-it-exam-prep.zip                  the skill zipped for claude.ai (folder at the zip root)
+dist/govt-it-exam-prep-gemini.zip           the skill zipped for the Gemini app (SKILL.md at the zip root)
 tools/build_data.py, package.py             rebuild the data from the question bank, and the zip
 ```
 
@@ -166,7 +166,7 @@ python3 tools/package.py
 ```
 
 Raise `version` in `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json`, so that plugin users get
-the update. People who uploaded the zip (claude.ai, Gemini) must upload the new zip again.
+the update. People who uploaded a zip (claude.ai, Gemini) must upload the new one again.
 
 ## Limits
 
