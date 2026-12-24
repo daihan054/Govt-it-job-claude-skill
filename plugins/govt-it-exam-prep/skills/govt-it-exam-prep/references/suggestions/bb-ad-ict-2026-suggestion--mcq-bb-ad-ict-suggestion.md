@@ -1,6 +1,6 @@
 # বাংলাদেশ ব্যাংক সহকারী পরিচালক (ICT) ২০২৬ — MCQ সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। বাংলাদেশ ব্যাংকের ১৮টি পরীক্ষার ৩৭৩টি রেকর্ড (MCQ ২৩৯ + লিখিত ১৩৪)।
+**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। বাংলাদেশ ব্যাংকের ১৮টি পরীক্ষার ৩৭৩টি রেকর্ড (MCQ ২৩৯ + লিখিত ১৩৪)।
 
 **মূল রেফারেন্স:**
 1. `Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)` — মার্জ হওয়া পদের একমাত্র প্রশ্নপত্র। মোট ৬০ রেকর্ড = **৪৯টি MCQ + ১১টি লিখিত**।

@@ -1,6 +1,6 @@
 # কম্বাইন্ড ব্যাংক অ্যাসিস্ট্যান্ট ডেটাবেজ অ্যাডমিনিস্ট্রেটর ২০২৬ — MCQ সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। এই পদের **৮টি পরীক্ষার ৩১৮টি রেকর্ড** (MCQ ১৮৬ + লিখিত ১৩২)।
+**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। এই পদের **৮টি পরীক্ষার ৩১৮টি রেকর্ড** (MCQ ১৮৬ + লিখিত ১৩২)।
 
 **মূল রেফারেন্স প্রশ্নপত্র:**
 

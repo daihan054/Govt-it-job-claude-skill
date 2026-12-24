@@ -16,7 +16,7 @@ With the skill installed, Claude can:
 - **help with written and viva prep**: repeated written questions, model-answer links and candidates' viva experiences.
 
 The data comes from the question bank at
-[daihan054/Govt-it-question-bank-last-16-years-compact-it](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it).
+[daihan054/Govt-it-BD-question-bank-encyclopedia](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia).
 Full explanations and model answers stay there; the skill links to them.
 
 ## Install
@@ -125,7 +125,7 @@ Each script lists its options with `--help`.
 When the question bank gets new papers, rebuild the data and the zip, then commit:
 
 ```bash
-python3 tools/build_data.py --repo /path/to/Govt-it-question-bank-last-16-years-compact-it
+python3 tools/build_data.py --repo /path/to/Govt-it-BD-question-bank-encyclopedia
 python3 tools/package.py
 ```
 

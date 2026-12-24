@@ -1,6 +1,6 @@
 # পেট্রোবাংলা CSE/IT ২০২৬ — লিখিত (ডিপার্টমেন্টাল ৪০) সাজেশন
 
-প্রশ্নকর্তা BUET · ★ = পেট্রোবাংলা বা BUET পরীক্ষায় কত বেশি এসেছে (৫ সর্বোচ্চ) · `MSc'26` = BUET MSc ০৩.১০.২০২৬ (সর্বশেষ BUET পেপার: ১৪টি প্রশ্ন, ১৪টি আলাদা টপিক — AI/ML ২, OS, C, OOP, Microprocessor ২, Database ২, Math, Algorithm ২, DLD, Networking math; পেট্রোবাংলা PB'22/PB'24-এর মতোই প্রতি টপিক থেকে একটা করে) · MCQ সাজেশন: [mcq-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/mcq-petrobangla-suggestion.md)
+প্রশ্নকর্তা BUET · ★ = পেট্রোবাংলা বা BUET পরীক্ষায় কত বেশি এসেছে (৫ সর্বোচ্চ) · `MSc'26` = BUET MSc ০৩.১০.২০২৬ (সর্বশেষ BUET পেপার: ১৪টি প্রশ্ন, ১৪টি আলাদা টপিক — AI/ML ২, OS, C, OOP, Microprocessor ২, Database ২, Math, Algorithm ২, DLD, Networking math; পেট্রোবাংলা PB'22/PB'24-এর মতোই প্রতি টপিক থেকে একটা করে) · MCQ সাজেশন: [mcq-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/mcq-petrobangla-suggestion.md)
 
 ## Important topic
 

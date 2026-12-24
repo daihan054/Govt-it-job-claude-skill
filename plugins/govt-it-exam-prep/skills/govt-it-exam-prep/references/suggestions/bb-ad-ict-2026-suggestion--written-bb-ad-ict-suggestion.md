@@ -1,6 +1,6 @@
 # বাংলাদেশ ব্যাংক সহকারী পরিচালক (ICT) ২০২৬ — লিখিত সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। লিখিত অংশে ৩,৫৪০টি প্রশ্ন (IT ২,৯৫৩ + General ৫৮৭)। বাংলাদেশ ব্যাংকের ১২টি পরীক্ষার **১৩৪টি লিখিত রেকর্ড**।
+**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। লিখিত অংশে ৩,৫৪০টি প্রশ্ন (IT ২,৯৫৩ + General ৫৮৭)। বাংলাদেশ ব্যাংকের ১২টি পরীক্ষার **১৩৪টি লিখিত রেকর্ড**।
 
 **চারটা মূল রেফারেন্স:**
 1. `Bangladesh Bank Assistant Director (ICT) 07.02.2025 (ET: DU)` — মার্জ হওয়া পদের একমাত্র পরীক্ষা, **১১টি লিখিত প্রশ্ন**।

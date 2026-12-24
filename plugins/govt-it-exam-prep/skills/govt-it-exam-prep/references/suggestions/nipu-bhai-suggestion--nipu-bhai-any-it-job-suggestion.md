@@ -2,7 +2,7 @@
 
 সূত্র: **Cloud IT Solution — An IT Book for Competitive Exam** (Cloud IT Online)
 বিষয়বস্তুঃ **আইটি এক্সাম** · পোস্টঃ **১০ গ্রেড ও তদুর্ধ**
-মূল পৃষ্ঠা: [পৃষ্ঠা ১](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-1.jpg) · [পৃষ্ঠা ২](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-2.jpg) · [পৃষ্ঠা ৩](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-3.jpg)
+মূল পৃষ্ঠা: [পৃষ্ঠা ১](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-1.jpg) · [পৃষ্ঠা ২](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-2.jpg) · [পৃষ্ঠা ৩](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Nipu%20bhai%20suggestion/cloud-it-suggestion-page-3.jpg)
 
 ---
 

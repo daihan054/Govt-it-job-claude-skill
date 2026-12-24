@@ -1,6 +1,6 @@
 # কম্বাইন্ড ব্যাংক অ্যাসিস্ট্যান্ট মেইনটেন্যান্স ইঞ্জিনিয়ার ২০২৬ — MCQ সাজেশন
 
-**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। এই পদের ঘরানার **১৯টি পরীক্ষার ৪৬১টি রেকর্ড** (MCQ ৩২৬ + লিখিত ১৩৫)।
+**ভিত্তি:** [`2. All-previous-year-question/`](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/2.%20All-previous-year-question/)-এর ৪৮টি `.md` ফাইল সম্পূর্ণ পড়া হয়েছে — ৭,৭৪৭টি প্রশ্ন, ৪১০টি আলাদা পরীক্ষা, ২০০৭–২০২৬। MCQ অংশে ৪,২০৭টি প্রশ্ন। এই পদের ঘরানার **১৯টি পরীক্ষার ৪৬১টি রেকর্ড** (MCQ ৩২৬ + লিখিত ১৩৫)।
 
 **মূল রেফারেন্স প্রশ্নপত্র:**
 

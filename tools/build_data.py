@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the skill's data and generated references from the question-bank repo.
 
-    python3 tools/build_data.py --repo "../Govt-it-question-bank-last-16-years-compact-it"
+    python3 tools/build_data.py --repo "../Govt-it-BD-question-bank-encyclopedia"
 
 Reads the bank with the repo's own parser (live-it-mcq-website/bank.py), so questions, options,
 answers, subtopics and exam tags are exactly what the repo holds. Writes:
@@ -18,7 +18,7 @@ from urllib.parse import quote, urljoin
 
 HERE = Path(__file__).resolve().parent.parent
 SKILL = HERE / "plugins" / "govt-it-exam-prep" / "skills" / "govt-it-exam-prep"
-REPO_URL = "https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/"
+REPO_URL = "https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/"
 
 GENERAL = {"gk", "bangla", "english", "math"}
 NAMES = {

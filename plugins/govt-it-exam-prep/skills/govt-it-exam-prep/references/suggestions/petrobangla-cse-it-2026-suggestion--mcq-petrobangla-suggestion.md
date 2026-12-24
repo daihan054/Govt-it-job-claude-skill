@@ -1,6 +1,6 @@
 # পেট্রোবাংলা CSE/IT ২০২৬ — MCQ (নন-ডিপার্টমেন্টাল ৬০) সাজেশন
 
-বাংলা ১৫ · ইংরেজি ১৫ · গণিত ১৫ · GK ১৫ · প্রশ্নকর্তা BUET · ★ = পেট্রোবাংলা বা BUET পরীক্ষায় কত বেশি এসেছে (৫ সর্বোচ্চ) · লিখিত সাজেশন: [written-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/written-petrobangla-suggestion.md)
+বাংলা ১৫ · ইংরেজি ১৫ · গণিত ১৫ · GK ১৫ · প্রশ্নকর্তা BUET · ★ = পেট্রোবাংলা বা BUET পরীক্ষায় কত বেশি এসেছে (৫ সর্বোচ্চ) · লিখিত সাজেশন: [written-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/written-petrobangla-suggestion.md)
 
 ## Important topic
 

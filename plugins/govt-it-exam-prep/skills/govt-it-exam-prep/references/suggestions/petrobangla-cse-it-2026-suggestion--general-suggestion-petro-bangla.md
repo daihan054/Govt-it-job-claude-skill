@@ -3,7 +3,7 @@
 সূত্র: **Bank / BUET Pattern — Non Department** হাতের লেখা নোট · NextGen IT Job Academy — Md. Sharzul Mostafa
 চারটি অংশ: **General Knowledge (৩২)**, **বাংলা (ব্যাকরণ ১২ + সাহিত্য ১৫)**, **English (১৮)**, **Math (১৮ + Extra ৮)**
 নোটের তারকা চিহ্ন অপরিবর্তিত রাখা হয়েছে — `***` = সবচেয়ে বেশি আসে, `**` = বেশি আসে, `v.v.i` = very very important
-ডিপার্টমেন্টাল সাজেশন: [written-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/written-petrobangla-suggestion.md) · [mcq-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-question-bank-last-16-years-compact-it/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/mcq-petrobangla-suggestion.md)
+ডিপার্টমেন্টাল সাজেশন: [written-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/written-petrobangla-suggestion.md) · [mcq-petrobangla-suggestion.md](https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/Suggestion/Petrobangla%20CSE-IT%202026%20suggestion/mcq-petrobangla-suggestion.md)
 
 ---
 
