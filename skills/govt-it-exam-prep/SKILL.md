@@ -1,6 +1,6 @@
 ---
 name: govt-it-exam-prep
-description: Bangladesh government IT job exam preparation from a bank of ~7,500 MCQs and ~3,500 written questions from 400+ real papers (2007–2026), tagged by employer, date and question setter (BUET, BIBM, DU, IBA …). Use it to explain the question pattern of any govt/bank IT exam, give a priority suggestion, fetch previous-year questions, build a timed practice exam with answer key, or write brand-new questions in the same style. Use this skill whenever the user mentions a Bangladeshi govt or bank IT post or exam — Assistant Programmer, Assistant Maintenance Engineer, Officer (IT), Senior Officer (IT), AD (ICT) Bangladesh Bank, Combined Bank, BPSC, BTCL, BPDB, DPDC, Petrobangla, BREB, NWPGCL and the like — or asks in English, Bangla or Banglish for "question pattern", "suggestion", "important topic", "previous year question", "model test", "practice exam" or "new question like the exam", even if they don't name the skill.
+description: Bangladesh government IT job exam preparation from a bank of ~7,500 MCQs and ~3,500 written questions from 400+ real papers (2007-2026), tagged by employer, date and question setter (BUET, BIBM, DU, IBA...). Use it to explain the question pattern of any govt/bank IT exam, give a priority suggestion, fetch previous-year questions, build a timed practice exam with answer key, or write brand-new questions in the same style. Use this skill whenever the user mentions a Bangladeshi govt or bank IT post or exam - Assistant Programmer, Assistant Maintenance Engineer, Officer (IT), Senior Officer (IT), AD (ICT) Bangladesh Bank, Combined Bank, BPSC, BTCL, BPDB, DPDC, Petrobangla, BREB, NWPGCL and the like - or asks in English, Bangla or Banglish for "question pattern", "suggestion", "important topic", "previous year question", "model test", "practice exam" or "new question like the exam", even if they don't name the skill.
 ---
 
 # Govt IT job exam prep (Bangladesh)
@@ -104,6 +104,9 @@ matching notes in `references/viva/`.
   bank does not have it and, if you can, search the web.
 - If the scripts cannot run here, the data files are JSON arrays with one record per line; grep them or load
   them with any JSON reader. They are large (mcq.json is 4 MB), so search them instead of reading them whole.
+- In the Gemini app zip the same data is split into parts with a `.txt` extension: `data/exams.txt`,
+  `data/mcq-01.txt`, `data/mcq-02.txt` ... and `data/written-01.txt` ... Each part is a JSON array in the same
+  one-record-per-line format. The scripts read either layout, and the suggestion files there have shorter names.
 
 ## Damaged records
 

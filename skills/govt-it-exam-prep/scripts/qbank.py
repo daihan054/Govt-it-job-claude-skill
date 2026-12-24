@@ -7,13 +7,24 @@ LETTERS = "abcdefgh"
 GENERAL = {"gk", "bangla", "english", "math"}
 
 
+def _read(stem):
+    """data/<stem>.json, or the Gemini zip's data/<stem>.txt / data/<stem>-01.txt, -02.txt ... parts (each a JSON array)."""
+    for f in (DATA / f"{stem}.json", DATA / f"{stem}.txt"):
+        if f.exists():
+            return json.loads(f.read_text(encoding="utf-8"))
+    parts = sorted(DATA.glob(f"{stem}-[0-9][0-9].txt"))
+    if not parts:
+        raise FileNotFoundError(f"no {stem}.json, {stem}.txt or {stem}-NN.txt in {DATA}")
+    return [r for p in parts for r in json.loads(p.read_text(encoding="utf-8"))]
+
+
 def load(kind):
     """kind: 'mcq' or 'written' -> list of dicts (see SKILL.md for the fields)."""
-    return json.loads((DATA / f"{kind}.json").read_text(encoding="utf-8"))
+    return _read(kind)
 
 
 def exams():
-    return json.loads((DATA / "exams.json").read_text(encoding="utf-8"))
+    return _read("exams")
 
 
 def add_filters(ap):
