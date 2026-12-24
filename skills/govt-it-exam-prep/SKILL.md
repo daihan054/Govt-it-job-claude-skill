@@ -105,8 +105,12 @@ matching notes in `references/viva/`.
 - If the scripts cannot run here, the data files are JSON arrays with one record per line; grep them or load
   them with any JSON reader. They are large (mcq.json is 4 MB), so search them instead of reading them whole.
 - In the Gemini app zip the same data is split into parts with a `.txt` extension: `data/exams.txt`,
-  `data/mcq-01.txt`, `data/mcq-02.txt` ... and `data/written-01.txt` ... Each part is a JSON array in the same
-  one-record-per-line format. The scripts read either layout, and the suggestion files there have shorter names.
+  `data/mcq-01.txt`, `data/mcq-02.txt` ... and `data/written-01.txt` ... There each record is a row, not an
+  object: `data/columns.txt` names the row's fields, and a row's first value points to a (topic, subtopic) pair
+  in its `subs` list. The scripts read either layout. To fit Gemini's upload size (about 1.7 million characters)
+  that zip leaves out the practice-set MCQs (`--source practice` finds nothing there), the `file` and `ref`
+  fields and `references/suggestions/`; for a suggestion note, build one from `stats.py` and `search.py`, or
+  point the user to the suggestion folders of the question bank on GitHub (see `README.md` there).
 
 ## Damaged records
 

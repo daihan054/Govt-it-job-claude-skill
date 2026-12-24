@@ -101,13 +101,18 @@ enough, because a skill's data files can be added only by uploading them.
    and do not upload the `skills/govt-it-exam-prep` folder itself. The Gemini zip is built to pass Gemini's upload checks:
    `SKILL.md` sits at its first level, it holds only `.md`, `.py` and `.txt` files (the file types the upload dialog
    lists), the large JSON data is split into `.txt` parts of under 300 KB each, and it has no hidden files such as
-   `.DS_Store`. It holds 64 files and 7 MB, inside Gemini's limits of 100 files and 100 MB.
+   `.DS_Store`. It is also slimmed to under 1.5 million characters of text, because Gemini refuses a larger skill:
+   it holds every real exam MCQ and written question, but not the book and coaching practice-set MCQs, the book
+   references or the ready-made suggestion notes in `references/suggestions/`. Ask Gemini to build a suggestion
+   from the data instead, or use Claude for those.
 2. In Gemini, open **Customize → Skills**. If you don't see Customize, look under **More**.
 3. Click **Create → Upload** and choose the zip. Do not unzip it first.
 4. Keep the skill switched on. Gemini then uses it on its own, or you can call it by typing `/` or `@` in a chat.
 
-If the upload still fails with "Couldn't upload the skill. Try again.", try once more in a new tab, then try the
-unzipped Gemini zip as a folder (**Create → Upload → folder**). If both fail, open an issue with a screenshot of the error.
+"Couldn't upload the skill. Try again." is what Gemini shows when a skill is too big. Testing showed that the limit is
+about 1.7–2 million characters of text in all (Google's help page names only 100 MB), which is why the Gemini zip is a slimmed
+copy. If you uploaded an older, larger Gemini zip, delete that skill and upload the current one. If it still fails,
+open an issue with a screenshot of the error.
 
 Uploading works in the Gemini web app and the Mac app. Help pages:
 
@@ -147,7 +152,7 @@ AGENTS.md                                   install steps written for AI agents
 install.py                                  copies the skill into an agent's skills folder
 .claude-plugin/marketplace.json, plugin.json  the Claude Code / claude.ai plugin (this repo is the plugin)
 dist/govt-it-exam-prep.zip                  the skill zipped for claude.ai (folder at the zip root)
-dist/govt-it-exam-prep-gemini.zip           the skill zipped for the Gemini app (SKILL.md at the zip root, data as .txt parts)
+dist/govt-it-exam-prep-gemini.zip           the skill zipped for the Gemini app (SKILL.md at the zip root, slimmed data as .txt parts)
 tools/build_data.py, package.py             rebuild the data from the question bank, and the zip
 ```
 

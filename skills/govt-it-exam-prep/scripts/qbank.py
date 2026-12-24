@@ -5,6 +5,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "data"
 LETTERS = "abcdefgh"
 GENERAL = {"gk", "bangla", "english", "math"}
+ANSWERS = "https://github.com/daihan054/Govt-it-BD-question-bank-encyclopedia/blob/main/1.%20All-previous-year-answer/"
 
 
 def _read(stem):
@@ -19,8 +20,30 @@ def _read(stem):
 
 
 def load(kind):
-    """kind: 'mcq' or 'written' -> list of dicts (see SKILL.md for the fields)."""
-    return _read(kind)
+    """kind: 'mcq' or 'written' -> list of dicts (see SKILL.md for the fields).
+    The Gemini package stores each record as a row (field names in data/columns.txt, topic and subtopic as one
+    index), leaves out `file` where it follows from the topic, and keeps `ex` as an index into exams or
+    [index, taker]; this rebuilds the usual dicts."""
+    qs = _read(kind)
+    if qs and isinstance(qs[0], list):
+        cols = _read("columns")
+        fields, subs = cols[kind], cols["subs"]
+        rows, qs = qs, []
+        for row in rows:
+            q = {"topic": subs[row[0]][0], "sub": subs[row[0]][1], "src": "previous"}
+            q.update((f, v) for f, v in zip(fields, row[1:]) if v is not None)
+            if kind == "mcq":
+                q.setdefault("a", None)
+            qs.append(q)
+    names = None
+    for q in qs:
+        q.setdefault("file", f"{ANSWERS}{kind}-answers/{q['topic']}.md")
+        if q.get("ex") and not isinstance(q["ex"][0], dict):
+            if names is None:
+                names = [e["name"] for e in exams()]
+            q["ex"] = [{"n": names[e[0]], "et": e[1]} if isinstance(e, list) else {"n": names[e], "et": ""}
+                       for e in q["ex"]]
+    return qs
 
 
 def exams():
